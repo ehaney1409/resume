@@ -4,7 +4,7 @@
 
 ## Executive Summary
 
-Sales Strategy and Operations leader with a foundation in econometrics and data analytics. Builds the planning models sales leaders run on: capacity and productivity baselines, segmentation, territory design, account assignment, and quota modeling, plus the dashboards and metric definitions that keep the business on track. At Crescendo AI, built the GTM Operating Model behind a $30M ARR, 18-month target and the Salesforce quota system that now serves as the source of truth for pipeline. At Monte Carlo Data, built the GTM targeting engine that redefined ICP, territory focus, and marketing spend allocation.
+Sales Strategy and Operations leader with a foundation in econometrics and data analytics. Builds the planning models sales leaders run on: capacity and productivity baselines, segmentation, territory design, account assignment, and quota modeling, plus the dashboards and metric definitions that keep the business on track. At Crescendo AI, built the GTM Operating Model behind a $30M ARR, 18-month target and the Salesforce quota system that now serves as the source of truth for pipeline.
 
 ## Experience
 
