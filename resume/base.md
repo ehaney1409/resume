@@ -57,7 +57,7 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 ## Education
 
 ### University of Maryland, Global Campus <span class="right">Adelphi, MD</span>
-**Master of Science in Data Analytics** — GPA: 3.67/4.00\
+**Master of Science in Data Analytics**, GPA: 3.67/4.00\
 Relevant Coursework: Data Management and Visualization, Machine Learning, and Predictive Modeling
 
 ### University of Maryland, College Park <span class="right">College Park, MD</span>

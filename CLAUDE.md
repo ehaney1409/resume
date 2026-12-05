@@ -1,0 +1,111 @@
+# Eric Haney job search: runbook
+
+This repo holds Eric's resume, per-job applications, and the tooling that turns
+Markdown into Google Docs in his exact format. Follow this file for any
+"find jobs" or "draft an application" task, including the daily scheduled run.
+
+## Fixed IDs
+
+| What | ID / URL |
+|---|---|
+| GitHub repo | ehaney1409/resume (private). `main` = base resume + tooling. One branch per application. |
+| Tracking sheet "Job Applications - Eric Haney" | spreadsheet `1RtnHYAQ1ywDtrgvBWifWq6xgPSvbbuQ3lmz3IoLSFz8`, tab `Sheet1` (sheetId 0) |
+| Drive parent folder "Job Applications (from GitHub)" | `1Wh81umSnoyywUA4NpUl5A_J5GjI2SWD0` |
+| Source Google Docs (format masters, read-only) | Resume `1CVs8_sRZJoobd2qrEvY3tWlmsnJHRLJXi7_gfR5GBS4`, Cover letter `1aes0TNkWs_KZAtpYTOV-QM6d5UJfaIcoqR9HpwaObsg` |
+
+Sheet columns: A Date Applied | B Company | C Job Title | D Status / Notes | E Job Link | F Application Folder.
+Row 1 is the header. Newest rows go at the top (row 2).
+
+## Search criteria (daily run)
+
+- Functions: Revenue Operations, Sales Operations, Marketing Operations, GTM Strategy & Operations,
+  GTM/Revenue/Marketing Analytics, GTM Systems / Business Systems (GTM).
+- Seniority: Senior Analyst, Lead Analyst, Manager, Senior Manager. Skip Director/Head/VP, and skip junior or associate roles.
+- Location: **US remote only.** Skip hybrid or onsite roles, and any listing restricted to non-US locations.
+- Fresh: posted in roughly the last 3 days, still open.
+- Prefer B2B SaaS / tech. Skip staffing agencies, contract roles, and roles below roughly $100K when pay is listed.
+- Skip anything already in the sheet: match on Job Link (column E), or Company + Job Title.
+  Also skip companies with a rejection in the last 60 days for the same title.
+- Draft an application for **every** match, up to 10 per run (best fit first). If more than 10
+  matches are found, add the rest as rows with status "Found - not drafted (over daily cap)".
+
+### Where to search
+
+Use WebSearch (send several queries in one turn), for example:
+- `site:jobs.ashbyhq.com "revenue operations" manager remote`
+- `site:job-boards.greenhouse.io "sales operations" manager remote`
+- `site:jobs.lever.co "marketing operations" manager remote`
+- `"GTM strategy" operations manager remote job` and The Muse (`site:themuse.com/jobs`)
+Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM Analytics.
+
+### Reading a posting (Ashby pages need JavaScript)
+
+- Ashby: `https://jobs.ashbyhq.com/<org>/<id>` returns only the title. Use the board API
+  `https://api.ashbyhq.com/posting-api/job-board/<org>?includeCompensation=true` with WebFetch and a prompt
+  naming the job id. The feed is paged by WebFetch offsets, so keep reading until the id is found.
+- Greenhouse: `https://boards-api.greenhouse.io/v1/boards/<org>/jobs/<id>`
+- Lever: `https://api.lever.co/v0/postings/<org>/<id>`
+- If a posting can't be read after reasonable tries, add a row "Found - posting unreadable" and move on.
+
+## Per-application workflow
+
+Slug: `<company>-<role>` lowercase, hyphens (e.g. `amplitude-marketing-analytics-manager`).
+
+1. `git checkout main && git pull`, then `git checkout -b app/<slug>`.
+2. `cp -r applications/_template applications/<slug>`. Fill `posting.md`: front matter, a
+   summary of responsibilities and requirements, compensation, location, and "Tailoring notes" (what to
+   lead with, plus gaps).
+3. `cp resume/base.md applications/<slug>/resume.md` and tailor it (rules below).
+4. Write `applications/<slug>/cover-letter.md` (rules below).
+5. Build:
+   `python3 scripts/make_docx.py resume applications/<slug>/resume.md "build/Eric Haney Resume - <Company>.docx"`
+   `python3 scripts/make_docx.py cover-letter applications/<slug>/cover-letter.md "build/Eric Haney Cover Letter - <Company>.docx"`
+   (needs `pip install --break-system-packages python-docx`). Files must be under the working
+   directory, not /tmp, to upload by file reference.
+6. Drive: create folder `<Company> - <Job Title>` inside the parent folder, then upload both .docx files
+   with `create_file` (contentMimeType = the .docx type, base64Content = `sha256:<hash>:<abs path>`,
+   parentId = new folder). They convert to Google Docs. Titles: `Eric Haney Resume - <Company>`,
+   `Eric Haney Cover Letter - <Company>`.
+7. Verify: export each doc as PDF (`download_file_content`, application/pdf), check it with `pdfinfo`/`pdftoppm`.
+   The resume should be 2 pages and the cover letter 1 page.
+8. Sheet: insert a row at index 1 (`insert_dimension`, ROWS 1-2, inheritFromBefore false), then write
+   A2:F2 = ["", Company, Job Title, "Drafted - not yet applied (auto YYYY-MM-DD)" or
+   "Drafted - not yet applied (resume + cover letter ready)" for manual requests, job URL, folder URL].
+9. Append a `## Links` section (folder + both doc URLs) to `posting.md`, commit, and push the branch:
+   `git -c push.negotiate=true push -u origin app/<slug>`.
+   Commit author: Eric Haney <erichaney17@gmail.com>.
+
+To revise an existing application, edit the Google Doc in place with the Google Docs connector
+(same link), and update the Markdown on its branch to match.
+
+## Resume tailoring rules
+
+- **Never invent experience, tools, titles, dates or metrics.** Reorder bullets, sharpen wording toward
+  the posting's language, rewrite the summary, and reorder skills. Keep every number exactly as in base.md.
+- Keep exactly 7 bullet lists (5 roles + Sprout's second title + Additional Information), or
+  `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
+- Real projects that may be used when relevant (Eric stated these):
+  - Crescendo: SQL/dbt models behind the pipeline metrics dashboard, classifying opps by source (Marketing, BDR, AE).
+  - Crescendo: a Python Streamlit "GTM Fantasy Draft" app used to run the AE account snake draft.
+  - Crescendo: Salesforce dashboards for AE/leader pipeline creation, health, stuck-in-stage, attainment; Tableau GTM dashboards.
+- Do NOT claim pricing/packaging, CPQ, usage-based pricing, multi-touch attribution, or people management. None are on the resume.
+- Flag anything borderline in `posting.md` under "Tailoring notes > Verify".
+
+## Cover letter rules
+
+- Follow `templates/cover-letter-style.md` and `templates/cover-letter-sample.md` (the 6sense letter).
+- 4 body paragraphs + "Thank you for your time and consideration." One page.
+- **No em dashes, anywhere.** Direct, grounded, warm. No buzzword stacking, no exclamation points.
+- Front matter: role, company, date (e.g. "December 5, 2026"), salutation ("Dear Hiring Team," unless a name is given).
+- Only cite metrics that appear in base.md.
+
+## Never
+
+- Never submit an application, create accounts, or fill in application forms. Drafting only; Eric applies himself.
+- Never edit or trash Eric's original Google Docs or existing sheet rows (other than adding rows at the top).
+- Never put personal data in URLs.
+
+## End of a daily run
+
+Send a short summary message: how many matches were found, which were drafted (company, title, folder link),
+any that were skipped and why, and any "Verify" flags Eric should check before applying.
