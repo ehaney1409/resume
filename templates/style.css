@@ -1,0 +1,12 @@
+body { font-family: "Calibri", "Carlito", "Helvetica", "Arial", sans-serif; font-size: 10.5pt; line-height: 1.25; color: #111; margin: 0; }
+h1 { text-align: center; font-size: 18pt; margin: 0 0 2px; letter-spacing: 1px; }
+.contact { text-align: center; font-size: 10pt; margin-bottom: 6px; }
+h2 { font-size: 11pt; text-transform: uppercase; border-bottom: 1px solid #111; margin: 10px 0 4px; padding-bottom: 1px; }
+h3 { font-size: 10.5pt; margin: 6px 0 0; }
+p { margin: 1px 0; }
+ul { margin: 2px 0 4px; padding-left: 18px; }
+li { margin: 1px 0; }
+.right { float: right; font-weight: normal; }
+/* cover letters */
+.letter { font-size: 11pt; line-height: 1.4; }
+.letter p { margin: 0 0 10px; }
