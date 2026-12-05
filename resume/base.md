@@ -1,6 +1,6 @@
 # ERIC HANEY
 
-<div class="contact">(410) 746-3765 | erichaney17@gmail.com | linkedin.com/in/ericahaney | Baltimore, MD</div>
+<div class="contact">\(410\) 746-3765 | erichaney17@gmail.com | linkedin.com/in/ericahaney | Baltimore, MD</div>
 
 ## Executive Summary
 
@@ -57,11 +57,11 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 ## Education
 
 ### University of Maryland, Global Campus <span class="right">Adelphi, MD</span>
-**Master of Science in Data Analytics** — GPA: 3.67/4.00
+**Master of Science in Data Analytics** — GPA: 3.67/4.00\
 Relevant Coursework: Data Management and Visualization, Machine Learning, and Predictive Modeling
 
 ### University of Maryland, College Park <span class="right">College Park, MD</span>
-**Bachelor of Science in Economics**
+**Bachelor of Science in Economics**\
 Relevant Coursework: Statistics I and II, Econometrics I and II
 
 ## Additional Information
