@@ -33,3 +33,9 @@ Armada: "hyperscaler for the edge", modular AI infrastructure for energy and def
 
 - Lead with: GTM Operating Model + capacity baseline, AE book rightsizing (territory/account assignment), quota tracking system, Sprout quota modeling and Fullcast territory design, Tableau/SQL.
 - Gaps: ~4.5 years ops + MS (counts as 2 per posting) vs 8+; no forecast cadence ownership, comp platform admin, or defense/hardware on the resume. Cover letter does not claim them.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1tcs8txCjqqem41A6y8gjA_fn1LuLTFfZ
+- Resume (Google Doc): https://docs.google.com/document/d/1_ePIKvMNFLVneBBjgXfiWZDl-BXgZ9ZLG0Tsy6Z3Ulg/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/15PJ4BX_meMx7q851Vgs9Hd_YeL6y1aEe3G7oAZQN_R4/edit
