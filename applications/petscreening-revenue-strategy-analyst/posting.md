@@ -32,3 +32,9 @@ PetScreening: pet-property tech SaaS for property managers (pet and assistance a
 - Eric is over-qualified on years; lead with analysis-to-revenue, segmentation, funnel conversion (Sellerate 73% SQO conversion), process automation, HubSpot.
 - Gaps: partnerships management and A/B testing not on the resume. Not claimed.
 - Verify: comp is likely below his current level; confirm interest before applying.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1dNe0vvi3BNgiKfFlfXQO7b7I90PxrQhR
+- Resume (Google Doc): https://docs.google.com/document/d/1ht_uWGTdJN-QPpMnm8v9Lo7TFARe89GDfowL9pLVooc/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1ateSBwN32mqLfb95EXNHqiAPgZawR2yB0IoYBtOX8pc/edit
