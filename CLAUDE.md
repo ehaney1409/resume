@@ -31,7 +31,15 @@ Row 1 is the header. Newest rows go at the top (row 2).
 
 ### Where to search
 
-Use WebSearch (send several queries in one turn), for example:
+Start with the sources that show posting age (learned 2026-12-05). Search-engine results for ATS
+sites carry no dates and are mostly stale or closed.
+
+1. Remote Rocketship US category pages, with WebFetch: `https://www.remoterocketship.com/us/jobs/<slug>/`
+   for slugs `revenue-operations`, `senior-revenue-operations`, `revenue-operations-analyst`,
+   `sales-operations`, `marketing-operations`. They list relative post age, US-remote status and pay. Each job
+   page (`/us/publicjobs/company/...`) has the full description and the original ATS apply link. Use that
+   ATS link as the Job Link. (`gtm-strategy` and `marketing-analytics` slugs 404.)
+2. Then WebSearch (send several queries in one turn) to fill gaps, for example:
 - `site:jobs.ashbyhq.com "revenue operations" manager remote`
 - `site:job-boards.greenhouse.io "sales operations" manager remote`
 - `site:jobs.lever.co "marketing operations" manager remote`
@@ -105,7 +113,23 @@ To revise an existing application, edit the Google Doc in place with the Google 
 - Never edit or trash Eric's original Google Docs or existing sheet rows (other than adding rows at the top).
 - Never put personal data in URLs.
 
+## Search log (every daily run)
+
+Eric uses these logs to quality-check and tune the search. Follow `search-logs/README.md`.
+
+- **At the start of the run:** read the newest `search-logs/*.md` file, especially its "Feedback (Eric)" section, and
+  `## Learned preferences` below. Apply them.
+- **During the run:** record every query/URL used and every posting considered: drafted, over cap, unreadable, or
+  skipped, each with a reason code.
+- **At the end:** write `search-logs/YYYY-MM-DD.md`, even if nothing was drafted. If feedback
+  states a durable rule, add it to `## Learned preferences` with the date. Commit on `main` and push:
+  `git checkout main && git pull && git add search-logs CLAUDE.md && git commit -m "Search log YYYY-MM-DD" && git -c push.negotiate=true push`.
+
+## Learned preferences
+
+<!-- Durable rules from Eric's feedback in search logs. Format: - (YYYY-MM-DD) rule -->
+
 ## End of a daily run
 
-Send a short summary message: how many matches were found, which were drafted (company, title, folder link),
+Write the search log (above), then send a short summary message: how many matches were found, which were drafted (company, title, folder link),
 any that were skipped and why, and any "Verify" flags Eric should check before applying.
