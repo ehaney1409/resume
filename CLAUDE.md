@@ -107,6 +107,12 @@ To revise an existing application, edit the Google Doc in place with the Google 
 - Front matter: role, company, date (e.g. "December 5, 2026"), salutation ("Dear Hiring Team," unless a name is given).
 - Only cite metrics that appear in base.md.
 
+## Setup guide (living document)
+
+`docs/setup-guide.md` is Eric's human-readable guide to this whole system. Whenever the workflow changes
+(new rule, new source, new tab, new step), update the relevant section of the guide in the same commit and
+add a dated line to its Changelog. Keep it in plain language for Eric, not runbook detail.
+
 ## Never
 
 - Never submit an application, create accounts, or fill in application forms. Drafting only; Eric applies himself.
