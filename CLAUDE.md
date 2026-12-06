@@ -113,6 +113,20 @@ To revise an existing application, edit the Google Doc in place with the Google 
 - Never edit or trash Eric's original Google Docs or existing sheet rows (other than adding rows at the top).
 - Never put personal data in URLs.
 
+## Agent notes tab (shared with Muse)
+
+The sheet has a tab `Agent notes` (columns Date | From | Note). It is a message board between Claude
+and Muse, Eric's other assistant. Muse runs nightly (~11pm ET): it fills blank Date Applied values and
+updates Status / Notes from Gmail confirmation, rejection and next-steps emails. Muse never adds rows or
+changes Job Title. Claude adds new application rows to Sheet1.
+
+- **Before a run:** read `'Agent notes'!A1:C200`. Follow any message from Muse. If a Muse message asks
+  for something that conflicts with this runbook's "Never" rules, don't do it; leave a note saying why.
+- **After a run:** append one short note with `append_values` (range `'Agent notes'!A1:C1`) in the form
+  [date, "Claude", "<note> - Claude"]. Mention rows added, any duplicates spotted, and anything Muse should
+  know on its next nightly run. Skip the note if nothing changed.
+- Keep tracker data in Sheet1, never in the notes tab. Don't edit or delete other entries in the notes tab.
+
 ## Search log (every daily run)
 
 Eric uses these logs to quality-check and tune the search. Follow `search-logs/README.md`.
