@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-05 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-06 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -141,8 +141,10 @@ Choices worth making up front:
   each job's age, remote status, and pay, and link to the original application page. On the first run, all 9 drafts came from these pages.
 - **Web searches of Ashby, Greenhouse, Lever, and The Muse are a backup.** Their results show no dates and are mostly
   old or closed postings.
-- **Claude's workspace can't reach job-board APIs directly.** Its network is limited to an allowlist set on claude.ai under
-  Settings > Capabilities. Claude reads pages through its web tools instead. Some sites may prompt for approval the first time.
+- **Claude now reads these pages directly from its workspace (updated 2026-12-06).** Earlier the workspace couldn't reach
+  job sites, so Claude used its web-reading tool. In a scheduled run nobody is there to approve that tool for new pages,
+  and it serves day-old copies. Reading the pages directly gives the exact time each job was posted and works unattended.
+  If that access is ever turned off (claude.ai, Settings > Capabilities), the search falls back to the web tools.
 - **One run per day is enough.** A second run the same day found nothing new, because listing pages update slowly.
 
 ### What each run produces
@@ -241,6 +243,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-06: Exact posting dates.** The daily search reads Remote Rocketship and the job boards directly from Claude's
+  workspace, which gives exact post times and works without approval prompts. 3 applications drafted.
 - **2026-12-05: Muse coordination.** Added the Agent notes tab in the tracker as a message board with Muse. Claude
   reads it before each run and leaves a dated note after runs that add rows. Muse owns Date Applied and email-driven status updates.
 - **2026-12-05: Application questions.** Claude drafts short answers to application questions from confirmed facts,

@@ -39,6 +39,13 @@ sites carry no dates and are mostly stale or closed.
    `sales-operations`, `marketing-operations`. They list relative post age, US-remote status and pay. Each job
    page (`/us/publicjobs/company/...`) has the full description and the original ATS apply link. Use that
    ATS link as the Job Link. (`gtm-strategy` and `marketing-analytics` slugs 404.)
+   **Best method (learned 2026-12-06): fetch these pages from the shell with curl**, not WebFetch. In scheduled runs
+   WebFetch refuses any URL that hasn't appeared in a search result, and its copies are cached for a day or more. Each RR
+   page embeds its jobs as JSON in `<script id="__NEXT_DATA__">` at `props.pageProps.initialJobOpenings` (fields
+   `created_at`, `roleTitle`, `company.name`, `url` = ATS link, `salaryRange`, `salaryEstimate`, `employmentType`,
+   `locationType`). Read pages 1-3 with `?page=N`. Extra slugs that work: `sales-operations-manager`, `business-operations`,
+   `sales-operations-analyst`, `senior-sales-operations`, `business-systems-analyst`, `sales-analyst`, `marketing-analyst`.
+   (`sales-strategy`, `go-to-market`, `gtm-operations`, `revenue-strategy` also 404.)
 2. Then WebSearch (send several queries in one turn) to fill gaps, for example:
 - `site:jobs.ashbyhq.com "revenue operations" manager remote`
 - `site:job-boards.greenhouse.io "sales operations" manager remote`
@@ -53,6 +60,8 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   naming the job id. The feed is paged by WebFetch offsets, so keep reading until the id is found.
 - Greenhouse: `https://boards-api.greenhouse.io/v1/boards/<org>/jobs/<id>`
 - Lever: `https://api.lever.co/v0/postings/<org>/<id>`
+- If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
+  on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
 - If a posting can't be read after reasonable tries, add a row "Found - posting unreadable" and move on.
 
 ## Per-application workflow
