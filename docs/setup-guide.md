@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-06 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-07 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -243,6 +243,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-07: More ways to read postings.** Claude can now read job pages hosted on Rippling directly, and can check
+  the job boards of a few hundred software companies for brand-new roles as a backup source. 1 application drafted (Nerdio).
 - **2026-12-06: Exact posting dates.** The daily search reads Remote Rocketship and the job boards directly from Claude's
   workspace, which gives exact post times and works without approval prompts. 3 applications drafted.
 - **2026-12-05: Muse coordination.** Added the Agent notes tab in the tracker as a message board with Muse. Claude

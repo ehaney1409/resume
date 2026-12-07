@@ -46,6 +46,8 @@ sites carry no dates and are mostly stale or closed.
    `locationType`). Read pages 1-3 with `?page=N`. Extra slugs that work: `sales-operations-manager`, `business-operations`,
    `sales-operations-analyst`, `senior-sales-operations`, `business-systems-analyst`, `sales-analyst`, `marketing-analyst`.
    (`sales-strategy`, `go-to-market`, `gtm-operations`, `revenue-strategy` also 404.)
+   Also works (2026-12-07): `senior-marketing-operations`, `senior-sales-operations-manager`. 404 or redirect:
+   `marketing-operations-manager`, `revenue-operations-manager`, `gtm-strategy-operations`.
 2. Then WebSearch (send several queries in one turn) to fill gaps, for example:
 - `site:jobs.ashbyhq.com "revenue operations" manager remote`
 - `site:job-boards.greenhouse.io "sales operations" manager remote`
@@ -60,6 +62,12 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   naming the job id. The feed is paged by WebFetch offsets, so keep reading until the id is found.
 - Greenhouse: `https://boards-api.greenhouse.io/v1/boards/<org>/jobs/<id>`
 - Lever: `https://api.lever.co/v0/postings/<org>/<id>`
+- Rippling (`ats.rippling.com/<board>/jobs/<id>`, common on RR): curl the page; `__NEXT_DATA__` > `props.pageProps.apiData.jobPost`
+  has `description`, `workLocations`, `payRangeDetails`, and `createdOn` (learned 2026-12-07; `createdOn` can be days earlier
+  than RR's `created_at`, so note both).
+- Optional gap-filler (2026-12-07): sweep the Greenhouse `boards-api.../boards/<org>/jobs` and Ashby board APIs for a list of
+  B2B SaaS companies, filtering titles and `first_published` / `publishedAt`. ~330 boards found no new in-criteria US-remote roles
+  on its first try, so it's a backup, not a primary source.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
 - If a posting can't be read after reasonable tries, add a row "Found - posting unreadable" and move on.
