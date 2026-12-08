@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-07 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-08 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -145,6 +145,11 @@ Choices worth making up front:
   job sites, so Claude used its web-reading tool. In a scheduled run nobody is there to approve that tool for new pages,
   and it serves day-old copies. Reading the pages directly gives the exact time each job was posted and works unattended.
   If that access is ever turned off (claude.ai, Settings > Capabilities), the search falls back to the web tools.
+- **RevOps Careers is the second source (added 2026-12-08).** revopscareers.com lists hundreds of new GTM and ops jobs a
+  day with posting dates. Claude reads its feed directly, then finds the original application page on the company's site.
+  It found 2 of the 4 drafts on Dec 8 that Remote Rocketship missed.
+- **Target: 5 to 10 new jobs a day (your ask, Dec 7).** Claude searches more sources to get there, but doesn't loosen the
+  fit rules just to hit the number. On quiet days the summary says how many it found and why.
 - **One run per day is enough.** A second run the same day found nothing new, because listing pages update slowly.
 
 ### What each run produces
@@ -243,6 +248,9 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-08: New source and daily target.** Added RevOps Careers as a second dated source, and set the 5 to 10 jobs a
+  day target you asked for through Muse. Added a page-count check when a tailored resume gains a bullet. 4 applications
+  drafted (Silverfort, Twilio, Xplor, TJM Labs), and a Givebutter row added at Muse's request.
 - **2026-12-07: More ways to read postings.** Claude can now read job pages hosted on Rippling directly, and can check
   the job boards of a few hundred software companies for brand-new roles as a backup source. 1 application drafted (Nerdio).
 - **2026-12-06: Exact posting dates.** The daily search reads Remote Rocketship and the job boards directly from Claude's

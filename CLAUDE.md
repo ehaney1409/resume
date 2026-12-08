@@ -48,6 +48,16 @@ sites carry no dates and are mostly stale or closed.
    (`sales-strategy`, `go-to-market`, `gtm-operations`, `revenue-strategy` also 404.)
    Also works (2026-12-07): `senior-marketing-operations`, `senior-sales-operations-manager`. 404 or redirect:
    `marketing-operations-manager`, `revenue-operations-manager`, `gtm-strategy-operations`.
+   Also works (2026-12-08): `revenue-analyst`, `senior-sales-operations-analyst`, `business-operations-manager`,
+   `senior-business-analyst`, `crm-manager`, `senior-business-operations` (low yield, mostly healthcare/gov BAs).
+1b. **RevOps Careers (learned 2026-12-08), second source, high yield.** revopscareers.com is a WordPress job board with a
+   public API: curl `https://revopscareers.com/wp-json/wp/v2/job-listings?per_page=100&page=N` (newest first, ~800 listings
+   per day, so read about 30-50 pages to cover 3 days). Fields: `date`, `title.rendered`, `meta._company_name`,
+   `meta._job_location`, `meta._remote_position`, `meta._job_salary`, and `content.rendered` (an AI summary with location and
+   requirements). It found Silverfort and Xplor on 2026-12-08, which Remote Rocketship missed. It does not link to the ATS, so
+   find the original posting on the company's careers page (Silverfort uses Comeet on silverfort.com/careers; Xplor's board is
+   `ats.rippling.com/clubessential-holdings-cjb/jobs`). Its summaries say "remote" loosely; confirm on the original page.
+   growthtalent.org `/jobs/marketing-ops` and `/jobs/data-analytics` job pages carry `datePosted` in JSON-LD (small, MOps-heavy).
 2. Then WebSearch (send several queries in one turn) to fill gaps, for example:
 - `site:jobs.ashbyhq.com "revenue operations" manager remote`
 - `site:job-boards.greenhouse.io "sales operations" manager remote`
@@ -68,6 +78,9 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
 - Optional gap-filler (2026-12-07): sweep the Greenhouse `boards-api.../boards/<org>/jobs` and Ashby board APIs for a list of
   B2B SaaS companies, filtering titles and `first_published` / `publishedAt`. ~330 boards found no new in-criteria US-remote roles
   on its first try, so it's a backup, not a primary source.
+- Workable (`apply.workable.com/<acct>/j/<code>`): curl `https://apply.workable.com/api/v2/accounts/<acct>/jobs/<code>` for
+  `published`, `workplace`, `description`, `requirements` (learned 2026-12-08).
+- Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
 - If a posting can't be read after reasonable tries, add a row "Found - posting unreadable" and move on.
@@ -107,6 +120,8 @@ To revise an existing application, edit the Google Doc in place with the Google 
 
 - **Never invent experience, tools, titles, dates or metrics.** Reorder bullets, sharpen wording toward
   the posting's language, rewrite the summary, and reorder skills. Keep every number exactly as in base.md.
+- Base resume fills 2 pages almost exactly. If you add a bullet (e.g. a stated project), trim elsewhere (shorter summary,
+  or the long AE Promotion bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
 - Keep exactly 7 bullet lists (5 roles + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
 - Real projects that may be used when relevant (Eric stated these):
@@ -163,6 +178,9 @@ Eric uses these logs to quality-check and tune the search. Follow `search-logs/R
   `git checkout main && git pull && git add search-logs CLAUDE.md && git commit -m "Search log YYYY-MM-DD" && git -c push.negotiate=true push`.
 
 ## Learned preferences
+
+- 2026-12-07 (Eric, relayed by Muse in Agent notes): aim for 5-10 new jobs added per day. Search more sources to reach this;
+  don't loosen the fit criteria to hit the number. If a run finds fewer, say so in the summary and log.
 
 <!-- Durable rules from Eric's feedback in search logs. Format: - (YYYY-MM-DD) rule -->
 
