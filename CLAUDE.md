@@ -80,6 +80,9 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   on its first try, so it's a backup, not a primary source.
 - Workable (`apply.workable.com/<acct>/j/<code>`): curl `https://apply.workable.com/api/v2/accounts/<acct>/jobs/<code>` for
   `published`, `workplace`, `description`, `requirements` (learned 2026-12-08).
+- SAP SuccessFactors boards (e.g. `jobs.dfinsolutions.com`): curl `/search/?q=<keyword>` for job links; each job page has the
+  full description and a posted date (learned 2026-12-09). Oracle HCM boards (e.g. Sinch, `*.fa.ocs.oraclecloud.com`): the REST
+  search did not return US jobs on 2026-12-09, so treat those postings as unreadable if not found.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
