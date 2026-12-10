@@ -32,3 +32,9 @@ Remote - US (select locations). $162,200-$219,400 (US Zone 2) or $144,200-$195,0
 - Lead with: Crescendo GTM Operating Model, AE book rightsizing, Sellerate BDR program scale-up, Monte Carlo targeting engine and account scoring framework adopted by CRO/CMO, $1M+ efficiency gains.
 - Gaps: ~4.5 years in ops (plus SDR years) vs 8+. No formal program management title, product/engineering partnership, cloud infrastructure or consumption-based pricing on the resume; none claimed.
 - Verify: "Remote - US: Select locations", not open in Dropbox's Zone 1; confirm Maryland is an eligible location. Eric applied to Dropbox CS Business Operations Manager on Dec 6 (no rejection recorded).
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1D8zaDfpAeVqPbfQjNeS9ZjQFLsjFEXC3
+- Resume (Google Doc): https://docs.google.com/document/d/1mGbZD5FNf5082Om1w53naxouakOskwrIbmyiSKCvkew/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1szW_lpMSVOGeBcDTy4F_QGTuBsbEOcx0dymkmuMwYrM/edit
