@@ -30,3 +30,9 @@ Listed as "New York, NY/Remote", #LI-Remote ("most US-based positions can also b
 - Lead with: Sprout Salesforce routing rearchitecture (60% fewer routers), Fullcast territory automation, Crescendo Salesforce quota tracking system, Salesforce/Tableau dashboards, SQL + Hightouch.
 - Gaps: No Salesforce certification (posting says required), no Service Cloud, Agile/Jira, or CPQ on the resume; none claimed. ~4.5 years in ops vs 5+.
 - Verify: The certification requirement may screen Eric out. Title says Sr. Manager but the work is a hands-on Salesforce business analyst role at $110-127.5K; confirm this is a direction he wants.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1zBJSNuQIzcqxckzSmMbcQXx1QApSw7VF
+- Resume (Google Doc): https://docs.google.com/document/d/1HPBiizl9hrxy5sU3a6W7x7n62754Sd6-2LV2mdNyVrc/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1dcTzMQFoBqZn7rCnl5Z1CpzOzDqxrKvvTGRv9zL2iMk/edit
