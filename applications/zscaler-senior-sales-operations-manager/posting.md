@@ -31,3 +31,9 @@ Remote (USA). $150,500-$215,000 base. Posted Dec 9, 2026 (Greenhouse first_publi
 - Lead with: GTM Operating Model + capacity baseline, AE book rightsizing, Salesforce quota system, Sprout quota modeling and territory design, Monte Carlo targeting engine.
 - Gaps: ~4.5 years in ops vs 8+ (the biggest gap; this is a senior level). No forecast cadence ownership, headcount management, Snowflake or cybersecurity on the resume; not claimed.
 - Verify: Letter mentions the Crescendo Streamlit "GTM Fantasy Draft" app as an example of building tools (stated project, not on the resume). Eric also has an open (not yet applied) draft for the Regional SO Manager role at Zscaler; consider applying to one or both.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1dPahs6N5Xh9eKx95ugQ9afBXvGLKoOW4
+- Resume (Google Doc): https://docs.google.com/document/d/1C3aF3o_vnj2gZRiRrjX7D1VW92vCwa7hOw7tOgWEsYQ/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1ki-zGFj0tdrfwff-nqHY9Fxh5ZEfLkd-oi57bgOkIN4/edit
