@@ -83,6 +83,11 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
 - SAP SuccessFactors boards (e.g. `jobs.dfinsolutions.com`): curl `/search/?q=<keyword>` for job links; each job page has the
   full description and a posted date (learned 2026-12-09). Oracle HCM boards (e.g. Sinch, `*.fa.ocs.oraclecloud.com`): the REST
   search did not return US jobs on 2026-12-09, so treat those postings as unreadable if not found.
+- SmartRecruiters (`jobs.smartrecruiters.com/<co>/<id>-...`): curl `https://api.smartrecruiters.com/v1/companies/<co>/postings/<id>`
+  for `releasedDate`, `location.remote`, and `jobAd.sections` (learned 2026-12-10). Kula boards (`careers.kula.ai/<co>/<id>-...`,
+  e.g. Invoca) carry a JSON-LD JobPosting with `datePosted`, `baseSalary` and location limits.
+- Check state or metro limits in the posting body even when it says remote: INNERGY (state list without MD) and Invoca
+  (within ~2 hours of named metros) were skipped on 2026-12-10 for this.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.

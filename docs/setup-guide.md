@@ -248,6 +248,9 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-10: Two more job sites readable.** Claude can now read postings hosted on SmartRecruiters and Kula, and checks
+  "remote" postings for state or city limits before drafting. 4 applications drafted (ServiceNow, Zscaler, Dropbox, ZipRecruiter).
+
 - **2026-12-08: New source and daily target.** Added RevOps Careers as a second dated source, and set the 5 to 10 jobs a
   day target you asked for through Muse. Added a page-count check when a tailored resume gains a bullet. 4 applications
   drafted (Silverfort, Twilio, Xplor, TJM Labs), and a Givebutter row added at Muse's request.
