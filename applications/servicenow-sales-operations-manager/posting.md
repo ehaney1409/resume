@@ -30,3 +30,9 @@ Remote (US; SmartRecruiters lists New York, NY with remote = true). $126,800-$18
 - Lead with: GTM Operating Model + capacity baseline, AE book rightsizing, Salesforce quota system, Sprout quota modeling, territory design and routing, pipeline dashboards.
 - Gaps: ~4.5 years in ops vs 5+. No Anaplan or forecast cadence ownership on the resume; not claimed. No rep training/onboarding claimed.
 - Verify: ServiceNow assigns "work personas" (remote, flexible, in office) by distance to the nearest office. Confirm the role is fully remote for a Baltimore address before applying.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1lNlSgZ-rVAuwSYpPPDs5FItRaITtuLU1
+- Resume (Google Doc): https://docs.google.com/document/d/10_rYNhKs07pejQXByB3GwJMFQDpeZxZczSREgq80k3I/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1dDyeO-2Jh2kLMS577erNVxtFuN-5YrMGNHBKbdtfSv4/edit
