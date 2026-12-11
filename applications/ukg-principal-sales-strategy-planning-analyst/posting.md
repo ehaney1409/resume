@@ -35,3 +35,9 @@ $133,900-$190,750 base, plus performance bonus and RSUs (per the RevOps Careers 
   on the resume; none claimed.
 - Verify: Years-of-experience gap may screen Eric out. Confirm the role is open to Maryland (posting says US telecommute
   with no state list).
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1ziXXY9xTyxo_EUMX8MBwNM79pPmzETb5
+- Resume (Google Doc): https://docs.google.com/document/d/10FMAaQbMHnWYjlIoSyrxTN8OiDSXrns5nZFLkgmbWGc/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1uwH9XgFig-X239RUxi1UWIuFglkSpDwuo-C8naTU3LI/edit
