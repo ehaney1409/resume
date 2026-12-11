@@ -88,6 +88,8 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   e.g. Invoca) carry a JSON-LD JobPosting with `datePosted`, `baseSalary` and location limits.
 - Check state or metro limits in the posting body even when it says remote: INNERGY (state list without MD) and Invoca
   (within ~2 hours of named metros) were skipped on 2026-12-10 for this.
+- UKG postings (`apply.ukg.com/careers/job/<id>`) and Lumen (`careers.lumen.com/careers/job/<id>-...`): curl the page for a JSON-LD
+  JobPosting with `datePosted` and location. freehire.me `/api/v1/go/<slug>` links redirect to the employer's ATS URL (learned 2026-12-11).
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
