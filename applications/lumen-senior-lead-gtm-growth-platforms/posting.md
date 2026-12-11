@@ -33,3 +33,9 @@ depending on state, plus bonus. New Integrated Demand & GTM team, reporting to t
   Lumen is a telecom/network company, so B2B tech but not SaaS.
 - Verify: Experience gap; confirm the posting is current (possible repost). Summary says "regression-based account scoring" rather
   than "propensity modeling" on purpose.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1RQ9zyoizvlDolBQh2b3dA08BvQFIQl8-
+- Resume (Google Doc): https://docs.google.com/document/d/1Q_vRilaIKn5XqUOVn36qIY5kz8yTc3V5Ya8QOCRI-_Q/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1t9E7NvjLEc0OsVik6Jm2jPTMJLqF_2M4yLnuXWf5VjE/edit
