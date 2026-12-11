@@ -34,3 +34,9 @@ neuroinclusive software for education and the workplace; ~800 employees across N
 - Gaps: No Databricks, Gainsight, bookings/ARR or renewals reporting on the resume; none claimed. Not EdTech.
 - Verify: Pay is not listed; the RR estimate ($81-99K) is below Eric's ~$100K floor, so confirm pay early. The added Crescendo
   bullet uses the stated SQL/dbt project; confirm the wording.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1YQE1JsYFTOTSicgniBOx-jqHjU1QgXDH
+- Resume (Google Doc): https://docs.google.com/document/d/1KgswtOSY8ALwiC6d8ZdHcB_hi_s8J3psDBLLIkcEvlQ/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1u97Ey-jZIjfDSI0MA8kcpkbcx-x3Btmdw896ZDktVuQ/edit
