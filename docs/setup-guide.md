@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-08 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-12 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -248,6 +248,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-12: Company career sites searchable.** Claude can now search the career sites UKG, Lumen and Qlik use (Eightfold)
+  directly, so roles found on job boards can be traced to the original posting. 6 applications drafted (Stripe, Qlik, UKG, Intellistack, Lumen, TRM Labs).
 - **2026-12-10: Two more job sites readable.** Claude can now read postings hosted on SmartRecruiters and Kula, and checks
   "remote" postings for state or city limits before drafting. 4 applications drafted (ServiceNow, Zscaler, Dropbox, ZipRecruiter).
 

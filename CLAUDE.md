@@ -90,6 +90,9 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   (within ~2 hours of named metros) were skipped on 2026-12-10 for this.
 - UKG postings (`apply.ukg.com/careers/job/<id>`) and Lumen (`careers.lumen.com/careers/job/<id>-...`): curl the page for a JSON-LD
   JobPosting with `datePosted` and location. freehire.me `/api/v1/go/<slug>` links redirect to the employer's ATS URL (learned 2026-12-11).
+- Eightfold career sites (UKG `apply.ukg.com`, Lumen `careers.lumen.com`, Qlik `qlik.eightfold.ai`): search with curl
+  `https://<host>/api/pcsx/search?domain=<company>.com&query=<title>&location=&start=0` (returns job ids, `postedTs`, location); the job page
+  `/careers/job/<id>` has a JSON-LD JobPosting. `/api/apply/v2/jobs/<id>?domain=<company>.com` also works on qlik.eightfold.ai (learned 2026-12-12).
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
