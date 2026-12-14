@@ -19,7 +19,12 @@ Row 1 is the header. Newest rows go at the top (row 2).
 ## Search criteria (daily run)
 
 - Functions: Revenue Operations, Sales Operations, Marketing Operations, GTM Strategy & Operations,
-  GTM/Revenue/Marketing Analytics, GTM Systems / Business Systems (GTM).
+  GTM/Revenue/Marketing Analytics, GTM Systems / Business Systems (GTM), ABM (account-based marketing), and Demand Generation
+  (ABM and Demand Gen added 2026-12-13 at Eric's request).
+  - ABM / Demand Gen fit: strongest where the role is about target-account selection, ICP and account scoring, segmentation,
+    pipeline targets, channel/budget allocation, funnel analytics, or SDR/BDR alignment (Eric's Monte Carlo and Crescendo work).
+    Score lower (fit 2-3) and flag "Verify" when the role is mainly hands-on paid media buying, MAP campaign building, or
+    multi-touch attribution. Skip as `off-function` when the core is content, creative, brand, events, or field marketing.
 - Seniority: Senior Analyst, Lead Analyst, Manager, Senior Manager. Skip Director/Head/VP, and skip junior or associate roles.
 - Location: **US remote only.** Skip hybrid or onsite roles, and any listing restricted to non-US locations.
 - Fresh: posted in roughly the last 5 days, still open (widened from 3 days on 2026-12-13 at Eric's request).
@@ -52,9 +57,14 @@ sites carry no dates and are mostly stale or closed.
    `marketing-operations-manager`, `revenue-operations-manager`, `gtm-strategy-operations`.
    Also works (2026-12-08): `revenue-analyst`, `senior-sales-operations-analyst`, `business-operations-manager`,
    `senior-business-analyst`, `crm-manager`, `senior-business-operations` (low yield, mostly healthcare/gov BAs).
+   ABM / Demand Gen slugs (2026-12-13) that work: `demand-generation-manager`, `senior-demand-generation-manager`, `growth-marketing`,
+   `senior-marketing-manager` (broad), `field-marketing-manager` (mostly skips). 404: `demand-generation`, `senior-demand-generation`,
+   `account-based-marketing`, `account-based-marketing-manager`, `abm`, `abm-manager`, `abm-marketing-manager`, `growth-marketing-manager`,
+   `demand-generation-specialist`, `marketing-programs-manager`.
 1b. **RevOps Careers (learned 2026-12-08), second source, high yield.** revopscareers.com is a WordPress job board with a
    public API: curl `https://revopscareers.com/wp-json/wp/v2/job-listings?per_page=100&page=N` (newest first, ~800 listings
-   per day, but on 2026-12-13 pages 1-30 reached back only ~2 days, so read pages until `date` is older than 5 days, roughly 60-80 pages). Fields: `date`, `title.rendered`, `meta._company_name`,
+   per day; read pages until `date` is older than 5 days, about 90 pages on 2026-12-13). **Fetch at most ~6 pages at a time with retries
+   and add `&_fields=id,date,link,title,meta,content`**: 30+ parallel requests silently drop about half the pages (learned 2026-12-13). Fields: `date`, `title.rendered`, `meta._company_name`,
    `meta._job_location`, `meta._remote_position`, `meta._job_salary`, and `content.rendered` (an AI summary with location and
    requirements). It found Silverfort and Xplor on 2026-12-08, which Remote Rocketship missed. It does not link to the ATS, so
    find the original posting on the company's careers page (Silverfort uses Comeet on silverfort.com/careers; Xplor's board is
@@ -195,6 +205,7 @@ Eric uses these logs to quality-check and tune the search. Follow `search-logs/R
 ## Learned preferences
 
 - 2026-12-13 (Eric): look for roles posted in the last 5 days instead of 3; 3 days was too restrictive.
+- 2026-12-13 (Eric): include ABM marketing and Demand Generation roles in the search.
 
 - 2026-12-07 (Eric, relayed by Muse in Agent notes): aim for 5-10 new jobs added per day. Search more sources to reach this;
   don't loosen the fit criteria to hit the number. If a run finds fewer, say so in the summary and log.

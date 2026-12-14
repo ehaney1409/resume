@@ -248,6 +248,11 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-13: ABM and Demand Gen roles added.** The search now includes account-based marketing and demand generation roles,
+  as you asked. Roles about target accounts, scoring, pipeline and SDR handoff rank highest. Roles that are mostly ad buying get a
+  lower fit score and a Verify flag, and content, brand or events roles are skipped. Also fixed a RevOps Careers download problem
+  that was silently dropping about half of its pages. The rerun drafted 3 applications (YCharts, UpMetrics, SimpliGov).
+
 - **2026-12-13: Wider date window.** The daily search now looks at roles posted in the last 5 days instead of 3, as you asked.
   Each run checks the whole 5 days, so a role it missed the first time can still be picked up. The Dec 13 run (a Sunday) found 0 matches.
 
