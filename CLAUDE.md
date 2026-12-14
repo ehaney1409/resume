@@ -22,7 +22,9 @@ Row 1 is the header. Newest rows go at the top (row 2).
   GTM/Revenue/Marketing Analytics, GTM Systems / Business Systems (GTM).
 - Seniority: Senior Analyst, Lead Analyst, Manager, Senior Manager. Skip Director/Head/VP, and skip junior or associate roles.
 - Location: **US remote only.** Skip hybrid or onsite roles, and any listing restricted to non-US locations.
-- Fresh: posted in roughly the last 3 days, still open.
+- Fresh: posted in roughly the last 5 days, still open (widened from 3 days on 2026-12-13 at Eric's request).
+  Each run looks at the whole 5-day window, not just what is new since the last run, so a role found late still counts.
+  Postings already skipped in an earlier log for a reason other than `stale` stay skipped unless the posting changed.
 - Prefer B2B SaaS / tech. Skip staffing agencies, contract roles, and roles below roughly $100K when pay is listed.
 - Skip anything already in the sheet: match on Job Link (column E), or Company + Job Title.
   Also skip companies with a rejection in the last 60 days for the same title.
@@ -52,7 +54,7 @@ sites carry no dates and are mostly stale or closed.
    `senior-business-analyst`, `crm-manager`, `senior-business-operations` (low yield, mostly healthcare/gov BAs).
 1b. **RevOps Careers (learned 2026-12-08), second source, high yield.** revopscareers.com is a WordPress job board with a
    public API: curl `https://revopscareers.com/wp-json/wp/v2/job-listings?per_page=100&page=N` (newest first, ~800 listings
-   per day, so read about 30-50 pages to cover 3 days). Fields: `date`, `title.rendered`, `meta._company_name`,
+   per day, but on 2026-12-13 pages 1-30 reached back only ~2 days, so read pages until `date` is older than 5 days, roughly 60-80 pages). Fields: `date`, `title.rendered`, `meta._company_name`,
    `meta._job_location`, `meta._remote_position`, `meta._job_salary`, and `content.rendered` (an AI summary with location and
    requirements). It found Silverfort and Xplor on 2026-12-08, which Remote Rocketship missed. It does not link to the ATS, so
    find the original posting on the company's careers page (Silverfort uses Comeet on silverfort.com/careers; Xplor's board is
@@ -191,6 +193,8 @@ Eric uses these logs to quality-check and tune the search. Follow `search-logs/R
   `git checkout main && git pull && git add search-logs CLAUDE.md && git commit -m "Search log YYYY-MM-DD" && git -c push.negotiate=true push`.
 
 ## Learned preferences
+
+- 2026-12-13 (Eric): look for roles posted in the last 5 days instead of 3; 3 days was too restrictive.
 
 - 2026-12-07 (Eric, relayed by Muse in Agent notes): aim for 5-10 new jobs added per day. Search more sources to reach this;
   don't loosen the fit criteria to hit the number. If a run finds fewer, say so in the summary and log.

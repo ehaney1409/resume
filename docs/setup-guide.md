@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-12 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-13 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -123,7 +123,7 @@ To set it up, tell Claude:
 
 > Set up a daily scheduled task at [time] my time that searches for new jobs and drafts applications for every match,
 > following the CLAUDE.md runbook in my resume repo. Criteria: [functions], [seniority range], [US remote only, or your
-> locations], posted in the last 3 days. Skip jobs already in my tracker. Cap it at 10 drafts per day.
+> locations], posted in the last 5 days. Skip jobs already in my tracker. Cap it at 10 drafts per day.
 
 Choices worth making up front:
 
@@ -247,6 +247,9 @@ Tips:
 ## Changelog
 
 Claude adds an entry here whenever the workflow changes.
+
+- **2026-12-13: Wider date window.** The daily search now looks at roles posted in the last 5 days instead of 3, as you asked.
+  Each run checks the whole 5 days, so a role it missed the first time can still be picked up. The Dec 13 run (a Sunday) found 0 matches.
 
 - **2026-12-12: Company career sites searchable.** Claude can now search the career sites UKG, Lumen and Qlik use (Eightfold)
   directly, so roles found on job boards can be traced to the original posting. 6 applications drafted (Stripe, Qlik, UKG, Intellistack, Lumen, TRM Labs).
