@@ -39,3 +39,9 @@ First additional hire on the marketing team, reporting to the VP of Marketing.
   measurement half of demand gen.
 - Verify: fit 3. HubSpot Marketing Hub workflows are required; Eric's resume lists HubSpot only as a tool. Event and content
   work are core to this role.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1fsvRKUHR126VJMZ8EYzRe_ut4v9VzH9H
+- Resume (Google Doc): https://docs.google.com/document/d/1abUwfQs92fa8sygazsieQFzNde5BAx-ZFHrHLuojnH4/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1cuVmJqKXVgRFf28i8SM8DOdDSYTfx4-VD_4lp_RY0ds/edit
