@@ -39,3 +39,9 @@ Read from the Remote Rocketship copy of the posting (the Paylocity page needs Ja
   leadership content; no wealth management background; 6+ years of B2B marketing asked. Cover letter frames him as the
   targeting and measurement side of ABM.
 - Verify: fit 3. Eric should be ready to speak to campaign execution and executive content, which are not on the resume.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1eWLCbx6_PXKPmb9HUb6kKvJgWbul6Ppv
+- Resume (Google Doc): https://docs.google.com/document/d/1vdWI8WcQNoZErvxG5O-V30QpemCo0ryYBtrH6MklrZk/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1Q8Grs95Mb8bkWeQ3V7ilu10XOOBPQNA5LfvXtG-V4ZE/edit
