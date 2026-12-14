@@ -4,25 +4,25 @@
 
 ## Executive Summary
 
-Revenue Operations and GTM Strategy leader with a foundation in econometrics and data analytics. Designs ICP scoring, segmentation, territory, and marketing allocation systems to improve revenue efficiency. Previously architected a GTM targeting engine at Monte Carlo Data that redefined ICP, territory focus, and marketing spend allocation. At Crescendo AI, built the GTM Reset Operating Model supporting a $30M ARR, 18-month target and the Salesforce quota system that now serves as the source of truth for pipeline.
+Revenue Operations and GTM Strategy leader with a foundation in econometrics and data analytics. Builds the scoring, segmentation, routing, and pipeline reporting that turn marketing demand into qualified pipeline SDRs and AEs can convert. Built the account scoring framework at Monte Carlo Data that moved marketing spend toward higher-yield segments, and at Crescendo AI scaled an AI BDR program and built the Salesforce system that serves as the source of truth for pipeline.
 
 ## Experience
 
 ### CrescendoAI Inc. <span class="right">San Francisco, CA (Remote)</span>
 **Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – Present</span>
 
-- Built the GTM Operating Model for a $30M ARR, 18-month target, with a rep-level capacity and productivity baseline
 - Scaled the Sellerate AI BDR program from 4 to 8 reps, generating 167 responses, 26 completed meetings, and 19 SQOs at a 73% conversion rate
 - Designed and built the Salesforce quota tracking system that now serves as the source of truth for Q3 PipeGen (199 opportunities, $16.5M) across channels and reps
+- Built the GTM Operating Model for a $30M ARR, 18-month target, with a rep-level capacity and productivity baseline
 - Led a multi-phase AE book rightsizing initiative, redistributing Tier A/B accounts across ~24 AEs through a Q3 snake draft and targeting ~75 accounts per rep
 
 ### Monte Carlo Data, Inc. <span class="right">San Francisco, CA (Remote)</span>
 **Revenue Operations Analyst** <span class="right">06/2025 – 12/2025</span>
 
-- Built Monte Carlo's GTM targeting engine that redefined ICP definition, territory design, and marketing allocation across a $30M ARR business
-- Reduced active account universe from 58,000 to 12,339 by deploying regression-based scoring and composite ICP modeling
-- Established the first unified Account Scoring and Prioritization Framework adopted by CRO, CMO, and GTM leadership
 - Redirected marketing spend away from historically low-yield segments, generating over $1M in projected annual efficiency gains
+- Established the first unified Account Scoring and Prioritization Framework adopted by CRO, CMO, and GTM leadership
+- Reduced active account universe from 58,000 to 12,339 by deploying regression-based scoring and composite ICP modeling
+- Built Monte Carlo's GTM targeting engine that redefined ICP definition, territory design, and marketing allocation across a $30M ARR business
 - Designed a multi-dimensional Data Maturity segmentation model used to align sellers to buyer maturity stages
 
 ### Sprout Social, Inc. <span class="right">Chicago, IL (Remote)</span>
@@ -68,5 +68,5 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 
 - **Technical Skills:** SQL, Hightouch (SQL to Salesforce Integrator), Monte Carlo, Python, Google Sheets, MS Excel, Looker, and Tableau
 - **Certifications:** Tableau Desktop I: Fundamentals and Tableau Desktop II: Intermediate (Trailhead Academy)
-- **Sales/Marketing Tools:** ZoomInfo, RingLead, Apollo, InsideView (Demandbase), Gong, Outreach, ChiliPiper, Instantly, RevenueHero, Clay, HubSpot, and Salesforce
+- **Sales/Marketing Tools:** HubSpot, Salesforce, ChiliPiper, RevenueHero, ZoomInfo, Clay, Apollo, InsideView (Demandbase), Outreach, Instantly, RingLead, and Gong
 - **Volunteering:** Local Leadership Board for Arthritis Foundation; raised over $2,000 supporting research for both the Arthritis Foundation and Arthritis National Research Foundation
