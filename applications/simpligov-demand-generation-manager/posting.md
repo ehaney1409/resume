@@ -41,3 +41,9 @@ Pay not listed. SimpliGov: government operations platform for state and local ag
 - Gaps (large): **no govtech or state/local government experience (a stated requirement)**; no marketing title; no paid media
   agency, landing page, nurture email or event program experience on the resume.
 - Verify: fit 2. The govtech requirement may screen him out. Eric should decide whether to apply.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1nKqy29wdq3kPdAp725bwTgcgf8OoT5qE
+- Resume (Google Doc): https://docs.google.com/document/d/1X5NOuaV-_Y02ZdlK3wf32gUR3zGOuRK3GJ3jzicBxoE/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1T8JSEptI78ftAFcuYscdlGc3p2uTc9PMc2T3p33Bbwc/edit
