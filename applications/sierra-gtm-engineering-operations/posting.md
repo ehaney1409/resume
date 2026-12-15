@@ -1,7 +1,7 @@
 ---
 company: Sierra
-role: GTM Engineering & Operations (open application, no single posting)
-url: https://sierra.ai/careers
+role: Marketing Strategy & Operations
+url: https://jobs.ashbyhq.com/Sierra/375aac8b-28f9-4122-b739-706b2c8565bb
 date_found: 2026-12-15
 status: drafting   # drafting | applied | interviewing | offer | closed
 applied_on:
@@ -9,38 +9,38 @@ applied_on:
 
 # Job posting
 
-Manual request from Eric (2026-12-15). Not tied to one posting. Sierra is one of Crescendo's biggest
-competitors; Eric wants the application to center on building GTM infrastructure, like his Kittil work.
+Manual request from Eric (2026-12-15), via Suchin Kundra's LinkedIn post (https://lnkd.in/p/eAxhqWp2):
+building Marketing Ops from 0 to 1 with AI across lead-to-opportunity flow, new product launches, and
+targets and planning. Sierra is one of Crescendo's biggest competitors. Eric wants the GTM-infrastructure /
+Kittil angle. Ashby posting published 2026-12-03.
 
-Closest open Sierra roles seen (careers page and thrivecap board, 2026):
-- GTM Engineer (San Francisco, $160K-$245K + equity): own the enrichment pipeline from signup/demo request
-  to scored, Salesforce-synced records; account fit scoring pipeline; LLM-powered internal tools (account
-  research, call summaries, RFP responses, Slack agents); data architecture. Wants 3+ years in GTM
-  engineering/RevOps, strong Python and TypeScript, SQL and schema design, production LLM experience.
-  Tools: Salesforce, HubSpot, Outreach, Clay, ZoomInfo, Cognism, Postgres, Fivetran, reverse ETL, Slack.
-- GTM Systems Engineer, GTM Operations (SF, London), GTM Operations Planning (SF, $215K-$245K),
-  GTM Strategy and Operations, Marketing Operations & Analytics Lead.
-
-Sierra context: AI agents for customer experience across chat and voice, expanding into sales and retention
-(Horizon, outbound engagement, launched July 2026). Raised $950M at ~$15.8B in May 2026.
+- Location: San Francisco, CA, onsite. Pay: $150K - $180K + equity.
+- Do: own marketing funnel operations (events ops, lead capture, routing, measurement); own lead flow to
+  Sales (score, route, SLA tracking, close gaps where leads stall); automate program ops with AI and
+  workflow tools; standardize lead stages, campaign tracking and data standards; own funnel reporting for
+  weekly reviews and QBRs; analyze pipeline by segment, region and program to recommend investment.
+- Bring: 2-4 years in MOps/RevOps/SalesOps/analytics at high-growth enterprise B2B; hands-on lead ops and
+  campaign-to-pipeline tracking; AI automation with adoption and results; judgment checking AI output
+  against source data; comfort with imperfect CRM data.
+- Even better: lead scoring, routing rules or funnel definitions adopted by marketing and sales; SQL; EMEA/APAC support.
 
 ## Tailoring notes
 
-- Lead with: GTM infrastructure (Monte Carlo scoring engine, Sprout routing rebuild, Crescendo quota system,
-  SQL/dbt pipeline models, Clay job-change automation), plus the Kittil agent-driven outbound system.
-- Added to resume (all stated by Eric): Clay PartnerHero job-change automation (2 Closed Won), dbt models,
-  Streamlit draft app, The Kiln / Different.ai partner ownership, Kittil line in Additional Information,
-  Cargo and Claude Code in tools. Trimmed AE Promotion bullet, one ZoomInfo and one Whitebox bullet,
-  and the Volunteering line for space.
+- Lead with: Sprout routing rebuild (60% fewer routers), Monte Carlo scoring framework and $1M marketing
+  reallocation, Crescendo SQL/dbt source classification and PipeGen source of truth, Salesforce
+  stuck-in-stage dashboards, Clay job-change automation (2 Closed Won), Kittil AI outbound with claim checks.
+- Cover letter addressed to Suchin (hiring manager, author of the post).
+- Trimmed for space: AE rightsizing bullet, Volunteering, one ZoomInfo and one Whitebox bullet, long AE Promotion wording.
 
 ### Verify
-- Location: Sierra roles are mostly in-person in San Francisco. Eric's search is US remote only; confirm he wants to pursue.
-- Competitor: the cover letter names Crescendo as his current employer in the same market. Confirm he is comfortable with that framing.
-- Kittil description says "building"; outbound goes live January 4, 2027, so there are no results to cite yet.
-- Gaps vs GTM Engineer: TypeScript and production LLM evaluation are not on the resume.
+- Location: onsite in San Francisco; Eric's search is US remote only.
+- Competitor: the cover letter names Crescendo as his current employer in the same market.
+- Seniority: posting asks for 2-4 years and pays $150K-$180K, likely below Eric's level.
+- Gaps: no events operations or EMEA/APAC experience; campaign tracking is light on the resume.
+- Kittil is described as "building"; outbound goes live January 4, 2027.
 
 ## Links
 
 - Folder: https://drive.google.com/drive/folders/1iyH_FcqZsedgWsPrJh6KU7UA9GoURfS8
-- Resume: https://docs.google.com/document/d/1EXg_iCUzjHPmlMln3qo8H9Ye9Ag6nzA8qfRDmr6EOhM/edit
-- Cover letter: https://docs.google.com/document/d/12mnKfYMrbdhv0Sj9OCHqNq6QlY9xnBg2PBwXXkML7Aw/edit
+- Resume: https://docs.google.com/document/d/1zthjBNAikpJvM0SxaCpZUEbDQecXLoY7oTcQZiexBfA/edit
+- Cover letter: https://docs.google.com/document/d/1kU6RmJ4BroraL6fA6BYvZWUS-RupHyEoaAGA8YD3hjk/edit

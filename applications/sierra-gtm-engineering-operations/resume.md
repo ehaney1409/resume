@@ -4,27 +4,27 @@
 
 ## Executive Summary
 
-GTM Strategy & Operations operator who builds go-to-market infrastructure: ICP and account scoring, enrichment and signal automation, routing, quota systems, and AI-assisted outbound. At Crescendo AI, built the GTM Reset Operating Model supporting a $30M ARR, 18-month target and the Salesforce quota system that now serves as the source of truth for pipeline. Also runs Kittil.io, a GTM consulting practice built on an agent-driven outbound system.
+GTM Strategy & Operations operator who builds the systems behind pipeline: lead scoring, routing and handoff, funnel definitions, pipeline reporting, and AI-assisted automation. At Monte Carlo Data, built the ICP and account scoring framework that redirected marketing spend toward higher-yield segments. At Crescendo AI, built the Salesforce quota system that now serves as the source of truth for pipeline. Also runs Kittil.io, a GTM consulting practice built on an AI-driven outbound system with a review step before anything sends.
 
 ## Experience
 
 ### CrescendoAI Inc. <span class="right">San Francisco, CA (Remote)</span>
 **Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – Present</span>
 
-- Built the GTM Operating Model for a $30M ARR, 18-month target, with a rep-level capacity and productivity baseline
-- Built a Clay automation tracking job changes of former PartnerHero points of contact after the acquisition, creating warm intros that led to 2 Closed Won deals
 - Designed and built the Salesforce quota tracking system that now serves as the source of truth for Q3 PipeGen (199 opportunities, $16.5M) across channels and reps
-- Built SQL/dbt models classifying pipeline by source (Marketing, BDR, AE)
+- Built SQL/dbt models classifying pipeline by source (Marketing, BDR, AE) behind the pipeline metrics dashboard
+- Built Salesforce dashboards for pipeline creation, health, stuck-in-stage, and attainment used by AEs and GTM leaders
+- Built a Clay automation tracking job changes of former PartnerHero points of contact after the acquisition, creating warm intros that led to 2 Closed Won deals
 - Scaled the Sellerate AI BDR program from 4 to 8 reps, generating 167 responses, 26 completed meetings, and 19 SQOs at a 73% conversion rate
-- Led a multi-phase AE book rightsizing initiative, redistributing Tier A/B accounts across ~24 AEs via a snake draft run in a Streamlit app I built
+- Built the GTM Operating Model for a $30M ARR, 18-month target, with a rep-level capacity and productivity baseline
 
 ### Monte Carlo Data, Inc. <span class="right">San Francisco, CA (Remote)</span>
 **Revenue Operations Analyst** <span class="right">06/2025 – 12/2025</span>
 
 - Built Monte Carlo's GTM targeting engine that redefined ICP definition, territory design, and marketing allocation across a $30M ARR business
-- Reduced active account universe from 58,000 to 12,339 by deploying regression-based scoring and composite ICP modeling
 - Established the first unified Account Scoring and Prioritization Framework adopted by CRO, CMO, and GTM leadership
 - Redirected marketing spend away from historically low-yield segments, generating over $1M in projected annual efficiency gains
+- Reduced active account universe from 58,000 to 12,339 by deploying regression-based scoring and composite ICP modeling
 - Designed a multi-dimensional Data Maturity segmentation model used to align sellers to buyer maturity stages
 
 ### Sprout Social, Inc. <span class="right">Chicago, IL (Remote)</span>
@@ -66,7 +66,7 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 
 ## Additional Information
 
-- **GTM Consulting (Kittil.io):** Building an agent-driven outbound system: ICP and personas in GitHub, Cargo research run through Claude Code, Apollo sequences on a warmed domain, and approval before enrollment
+- **AI Automation (Kittil.io):** Building an AI-driven outbound system for my consulting practice: ICP and personas in GitHub, Cargo research run through Claude Code, Apollo sequences, and a check of every claim against approved sources before enrollment
 - **Technical Skills:** SQL, dbt, Python (Streamlit), Hightouch (SQL to Salesforce Integrator), Claude Code, Looker, Tableau, and Excel
-- **Sales/Marketing Tools:** Salesforce, HubSpot, Clay, Cargo, Apollo, ZoomInfo, Outreach, Gong, Instantly, ChiliPiper, RevenueHero, and RingLead
+- **Sales/Marketing Tools:** Salesforce, HubSpot, ChiliPiper, RevenueHero, Clay, Cargo, Apollo, ZoomInfo, Outreach, Gong, Instantly, and RingLead
 - **Certifications:** Tableau Desktop I and II (Trailhead Academy)
