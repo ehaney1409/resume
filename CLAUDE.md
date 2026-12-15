@@ -105,6 +105,14 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
 - Eightfold career sites (UKG `apply.ukg.com`, Lumen `careers.lumen.com`, Qlik `qlik.eightfold.ai`): search with curl
   `https://<host>/api/pcsx/search?domain=<company>.com&query=<title>&location=&start=0` (returns job ids, `postedTs`, location); the job page
   `/careers/job/<id>` has a JSON-LD JobPosting. `/api/apply/v2/jobs/<id>?domain=<company>.com` also works on qlik.eightfold.ai (learned 2026-12-12).
+- More ATS readers (learned 2026-12-15): Breezy HR (`<co>.breezy.hr`): curl `https://<co>.breezy.hr/json` for `published_date`,
+  remote details and salary. UKG / UltiPro boards (`recruiting.ultipro.com/<tenant>/JobBoard/<board>/`): POST
+  `.../JobBoardView/LoadSearchResults` with JSON `{"opportunitySearch":{"Top":50,"Skip":0,"QueryString":"<kw>","OrderBy":[{"Value":"postedDateDesc","PropertyName":"PostedDate","Ascending":false}],"Filters":[]}}`;
+  the OpportunityDetail page embeds the description and `PostedDate`. ClearCompany (TimelyCare): the careers page loads site id
+  `data-site-id`; curl `https://careers-api.clearcompany.com/v1/<siteId>` for all postings with full descriptions (no posted date).
+  iCIMS job pages (`?in_iframe=1`) carry a JSON-LD `datePosted`.
+- On 2026-12-15 Remote Rocketship returned a Cloudflare "Just a moment" challenge (403) to every curl request, and WebFetch only had
+  a Dec 10 cached copy. Don't try to get around the challenge; lean on RevOps Careers plus company ATS APIs that day and retry RR next run.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
