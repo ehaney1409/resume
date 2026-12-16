@@ -245,6 +245,7 @@ Tips:
 - Spend five minutes a week on the search logs. That feedback is what makes the daily search better.
 
 ## Changelog
+
 Claude adds an entry here whenever the workflow changes.
 
 - **2026-12-16: Remote Rocketship fallback.** While Remote Rocketship blocks direct downloads, the daily run reads its recent stored copies
