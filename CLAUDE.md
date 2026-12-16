@@ -113,6 +113,8 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   iCIMS job pages (`?in_iframe=1`) carry a JSON-LD `datePosted`.
 - On 2026-12-15 Remote Rocketship returned a Cloudflare "Just a moment" challenge (403) to every curl request, and WebFetch only had
   a Dec 10 cached copy. Don't try to get around the challenge; lean on RevOps Careers plus company ATS APIs that day and retry RR next run.
+  Still blocked on 2026-12-16. That day a WebSearch like `remoterocketship revenue operations manager remote` returned RR category URLs, and
+  WebFetch on those returned stored copies only a few hours old (`/us/jobs/revenue-operations/`), which surfaced Fivetran. Worth one try each run.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.

@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-13 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-16 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -245,9 +245,10 @@ Tips:
 - Spend five minutes a week on the search logs. That feedback is what makes the daily search better.
 
 ## Changelog
-
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-16: Remote Rocketship fallback.** While Remote Rocketship blocks direct downloads, the daily run reads its recent stored copies
+  through web search instead.
 - **2026-12-13: ABM and Demand Gen roles added.** The search now includes account-based marketing and demand generation roles,
   as you asked. Roles about target accounts, scoring, pipeline and SDR handoff rank highest. Roles that are mostly ad buying get a
   lower fit score and a Verify flag, and content, brand or events roles are skipped. Also fixed a RevOps Careers download problem
