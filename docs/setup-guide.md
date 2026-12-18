@@ -248,6 +248,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-18: Layout check and more job sites.** Claude now checks that a job title is never left alone at the bottom of page 1 of your resume,
+  and can read postings hosted by Fortive companies and on Paycor. 10 applications drafted, the daily cap.
 - **2026-12-16: Remote Rocketship fallback.** While Remote Rocketship blocks direct downloads, the daily run reads its recent stored copies
   through web search instead.
 - **2026-12-13: ABM and Demand Gen roles added.** The search now includes account-based marketing and demand generation roles,

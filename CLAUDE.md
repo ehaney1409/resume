@@ -115,6 +115,10 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   a Dec 10 cached copy. Don't try to get around the challenge; lean on RevOps Careers plus company ATS APIs that day and retry RR next run.
   Still blocked on 2026-12-16. That day a WebSearch like `remoterocketship revenue operations manager remote` returned RR category URLs, and
   WebFetch on those returned stored copies only a few hours old (`/us/jobs/revenue-operations/`), which surfaced Fivetran. Worth one try each run.
+- More boards (learned 2026-12-18): Fortive companies (Provation, Accruent, ServiceChannel, Gordian) use Eightfold at `fortive.eightfold.ai` (same
+  `/api/pcsx/search?domain=fortive.com` call). Paycor boards: curl `https://recruitingbypaycor.com/career/CareerHome.action?clientId=<id>` for links, then the
+  `JobIntroduction.action` page for the text (no posted date). Ashby org names can contain spaces (`8090%20Solutions%20Inc`). A company's careers page usually reveals its ATS slug.
+  RR job pages are refused by WebFetch in scheduled runs; use the ATS link shown on the RR category page.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
@@ -157,6 +161,8 @@ To revise an existing application, edit the Google Doc in place with the Google 
   the posting's language, rewrite the summary, and reorder skills. Keep every number exactly as in base.md.
 - Base resume fills 2 pages almost exactly. If you add a bullet (e.g. a stated project), trim elsewhere (shorter summary,
   or the long AE Promotion bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
+- After upload, check that page 1 of the exported resume does not end on the "Sales Operations Analyst" title line. If it does, set `keepWithNext`
+  on that paragraph in the Google Doc with `update_doc` (2026-12-18).
 - Keep exactly 7 bullet lists (5 roles + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
 - Real projects that may be used when relevant (Eric stated these):
