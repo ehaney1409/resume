@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-16 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-19 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -248,6 +248,9 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-19: Layout fix built in, and wider title matching.** The resume builder now keeps each job title with its bullets, so a title should
+  no longer be left alone at the bottom of page 1. The search also reads more Remote Rocketship category pages and looks for "strategy" and
+  "insights" titles, which is how it found Rithum. 6 applications drafted (Rithum, Avetta, Databento, RTA, Wrapbook, Eve).
 - **2026-12-18: Layout check and more job sites.** Claude now checks that a job title is never left alone at the bottom of page 1 of your resume,
   and can read postings hosted by Fortive companies and on Paycor. 10 applications drafted, the daily cap.
 - **2026-12-16: Remote Rocketship fallback.** While Remote Rocketship blocks direct downloads, the daily run reads its recent stored copies

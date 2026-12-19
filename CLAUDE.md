@@ -119,6 +119,12 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   `/api/pcsx/search?domain=fortive.com` call). Paycor boards: curl `https://recruitingbypaycor.com/career/CareerHome.action?clientId=<id>` for links, then the
   `JobIntroduction.action` page for the text (no posted date). Ashby org names can contain spaces (`8090%20Solutions%20Inc`). A company's careers page usually reveals its ATS slug.
   RR job pages are refused by WebFetch in scheduled runs; use the ATS link shown on the RR category page.
+- RR category URLs via search (learned 2026-12-19): a WebSearch phrased like `"remote sales operations jobs in the US (December 2026)" remoterocketship` (mode extended)
+  returns many category URLs that WebFetch can then open. Always check the `retrieved_at` date; some copies are weeks old. Worth opening each run: `/us/jobs/saas/` (found Rithum,
+  whose title has no ops keyword), `/us/jobs/demand-generation-manager/`, `/us/jobs/operations-analyst/`, and the no-www `remoterocketship.com/jobs/sales-operations-manager`,
+  `/jobs/revenue-operations-analyst`, `/jobs/marketing-operations`. Also include "insights", "strategy" and "ICP" in title filters.
+- Paylocity (learned 2026-12-19): the company's `recruiting.paylocity.com/recruiting/jobs/All/<guid>/<name>` page has `window.pageData` JSON with `JobId` and `PublishedDate`;
+  the posting is `/Recruiting/Jobs/Details/<JobId>`. JazzHR (`<co>.applytojob.com`) pages carry a JSON-LD `datePosted`. Phenom sites (careers.cisco.com) have JSON-LD on `/global/en/job/<id>`.
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
@@ -162,7 +168,7 @@ To revise an existing application, edit the Google Doc in place with the Google 
 - Base resume fills 2 pages almost exactly. If you add a bullet (e.g. a stated project), trim elsewhere (shorter summary,
   or the long AE Promotion bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
 - After upload, check that page 1 of the exported resume does not end on the "Sales Operations Analyst" title line. If it does, set `keepWithNext`
-  on that paragraph in the Google Doc with `update_doc` (2026-12-18).
+  on that paragraph in the Google Doc with `update_doc` (2026-12-18). `make_docx.py` sets this since 2026-12-19, so this is now a check, not a routine fix.
 - Keep exactly 7 bullet lists (5 roles + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
 - Real projects that may be used when relevant (Eric stated these):
