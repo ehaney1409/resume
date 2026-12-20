@@ -70,6 +70,12 @@ sites carry no dates and are mostly stale or closed.
    find the original posting on the company's careers page (Silverfort uses Comeet on silverfort.com/careers; Xplor's board is
    `ats.rippling.com/clubessential-holdings-cjb/jobs`). Its summaries say "remote" loosely; confirm on the original page.
    growthtalent.org `/jobs/marketing-ops` and `/jobs/data-analytics` job pages carry `datePosted` in JSON-LD (small, MOps-heavy).
+1c. **Company board sweep (learned 2026-12-20), highest yield that day: run it first.** `python3 scripts/board_sweep.py 6` reads about 940 Greenhouse, Ashby and
+   Lever boards listed in `scripts/boards.txt` in under a minute and prints recent US-remote title matches with exact posting dates. It found all 5 drafts on 2026-12-20
+   (ServiceTitan x2, Ping Identity, Fieldwire, Skillsoft). Add a `<gh|ash|lv> <slug>` line whenever a run finds a new board. "[remote] Hybrid" means hybrid: skip.
+1d. **Himalayas (learned 2026-12-20).** Public API with dates, pay and full descriptions: curl
+   `https://himalayas.app/jobs/api/search?q=<title>&country=US&sort=recent&page=N` (20 per page; `pubDate` is epoch seconds and can be later than the ATS date).
+   It also carries readable text for Workday postings that block us (EverCommerce, AutoStore), so check it before marking a posting unreadable.
 2. Then WebSearch (send several queries in one turn) to fill gaps, for example:
 - `site:jobs.ashbyhq.com "revenue operations" manager remote`
 - `site:job-boards.greenhouse.io "sales operations" manager remote`

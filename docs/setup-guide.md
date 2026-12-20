@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-19 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-20 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -152,6 +152,10 @@ Choices worth making up front:
   fit rules just to hit the number. On quiet days the summary says how many it found and why.
 - **One run per day is enough.** A second run the same day found nothing new, because listing pages update slowly.
 
+- **Company job boards, read directly (added 2026-12-20).** A small script checks about 940 software companies' own job boards in under a minute and
+  lists recent US-remote roles with exact posting dates. It found all 5 drafts on Dec 20. If you know a company you want watched, tell Claude and it can be added to the list.
+- **Himalayas (added 2026-12-20).** A remote job site with posting dates and pay. It also helps Claude read postings that were blocked before.
+
 ### What each run produces
 
 - **A push notification** with what it found, what it drafted (with folder links), what it skipped and why, and
@@ -248,6 +252,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-20: Company board sweep and Himalayas.** The daily search now checks about 940 company job boards directly and uses Himalayas as another dated source.
+  5 applications drafted (ServiceTitan x2, Ping Identity, Fieldwire, Skillsoft).
 - **2026-12-19: Layout fix built in, and wider title matching.** The resume builder now keeps each job title with its bullets, so a title should
   no longer be left alone at the bottom of page 1. The search also reads more Remote Rocketship category pages and looks for "strategy" and
   "insights" titles, which is how it found Rithum. 6 applications drafted (Rithum, Avetta, Databento, RTA, Wrapbook, Eve).
