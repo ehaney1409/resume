@@ -131,6 +131,8 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   `/jobs/revenue-operations-analyst`, `/jobs/marketing-operations`. Also include "insights", "strategy" and "ICP" in title filters.
 - Paylocity (learned 2026-12-19): the company's `recruiting.paylocity.com/recruiting/jobs/All/<guid>/<name>` page has `window.pageData` JSON with `JobId` and `PublishedDate`;
   the posting is `/Recruiting/Jobs/Details/<JobId>`. JazzHR (`<co>.applytojob.com`) pages carry a JSON-LD `datePosted`. Phenom sites (careers.cisco.com) have JSON-LD on `/global/en/job/<id>`.
+- JobScore boards (`careers.jobscore.com/careers/<co>`, e.g. Finalsite): curl `https://careers.jobscore.com/jobs/<co>/feed.json` for every posting with full
+  description, location, remote flag and `opened_date` (learned 2026-12-23).
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
