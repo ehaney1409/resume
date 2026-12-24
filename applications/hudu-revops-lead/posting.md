@@ -37,3 +37,9 @@ Hudu is SaaS documentation software for IT teams and MSPs. Hands-on RevOps lead 
 - Deep hands-on HubSpot administration is required; Eric's main CRM work is Salesforce.
 - They will ask to see real AI-built automations or reports.
 - The SQL/dbt bullet comes from the stated project list, not base.md.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1XZoNA5prk-J6vcYMvFuvmVqW4dxvG3i-
+- Resume (Google Doc): https://docs.google.com/document/d/1YwMmnT-5-mBHEuZbZY_xR9_jhJ2XXOik7DtBxCk3eUg/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1-p-bi5OC85NjoZNVjqhSVYtQdINy29yfHAkKrRY-K70/edit
