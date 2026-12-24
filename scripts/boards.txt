@@ -948,3 +948,5 @@ ash go-nimbly
 ash Wordly.ai%20Careers
 gh censys
 gh pathrobotics
+ash qdrant.tech
+gh billcom
