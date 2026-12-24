@@ -37,3 +37,9 @@ Qdrant is an open-source vector search engine (Series B). Lean GTM Operations te
 - A delivered AI workflow with a measurable result is required; none is on the resume (the Streamlit app is Python, not AI).
 - Hands-on campaign building is part of the role.
 - The SQL/dbt bullet and the Streamlit app in the cover letter come from the stated project list.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1CAjDzpV5sYvcaNHU24DeIYGch4OseBVF
+- Resume (Google Doc): https://docs.google.com/document/d/18ajzEYLyCPCYJRre3DM5xpV2Dfsk5TfnSwhboh06hu8/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1tUM5ef4NnSMdDJLx96gGTMQio4l0qvM0aUhR9RuN9Nc/edit
