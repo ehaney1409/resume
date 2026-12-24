@@ -38,3 +38,9 @@ Sonatype is software supply chain security (Maven Central, Nexus Repository).
 - Two stated requirements are missing: an active Salesforce Administrator Certification and Salesforce CPQ proficiency. Decide whether this is worth applying to.
 - Pay is not listed.
 - The Salesforce dashboards bullet comes from the stated project list, not base.md.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1b_M5wfx2Ku66OvYIejfB2lL1dWp8330B
+- Resume (Google Doc): https://docs.google.com/document/d/1mFw8pDbZ2aCn5ZBazCsvlM9Xn2aZtUe7LjgkVckyDZ8/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1TkIYl6D421cUvjEUCSrcvwkBpe27puI4cCLkrgUmKVQ/edit
