@@ -36,3 +36,9 @@ Profound is an AI marketing platform (AI search visibility, agents for research,
 - Pay range is stated only for NYC/SF; confirm the range and that the role is open to Maryland.
 - The Salesforce dashboards bullet comes from the stated project list, not base.md.
 - Practical AI fluency is requested; be ready with examples.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1OA_GmNy084nkz4mTofElglgg7wjCjQUF
+- Resume (Google Doc): https://docs.google.com/document/d/1rjPHs1B2k7fXbQCGANOjuqzQGk1VzqVRITO6D4WNe7w/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1N0o5qAfDQ3V9tTQ9GqeE0XR6_MNNNJ4go3wYOE_Ul_k/edit
