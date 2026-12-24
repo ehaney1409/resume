@@ -35,3 +35,9 @@ Hex is a data and analytics platform (notebooks, natural language analysis). The
 - 3+ years as a Salesforce administrator or BSA is required; Eric's titles are analyst roles, and his Salesforce work is routing, quota and reporting.
 - Quote to cash is part of the scope; CPQ is not on the resume and is not claimed.
 - The SQL/dbt bullet comes from the stated project list, not base.md.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1NZSq1JALF9j78y-G0XJddZOFFHGN7E_U
+- Resume (Google Doc): https://docs.google.com/document/d/1BharGmGqTGPPDg2TrW0-_pn22mshEqdpP5312qb9nbc/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1CKBJyzd75doxRWg-v3YO_sRN6_Zjws2uZR8MRJUkmUs/edit
