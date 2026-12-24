@@ -35,3 +35,9 @@ Marketing lead for one of BILL's sales segments, owning its pipeline target.
 - Experience bar: 9+ years in B2B demand generation (7+ with a master's). Eric has about 5.5 years total and no demand gen title.
 - Hands-on channel execution (events, paid, email, direct mail, webinars) and budget ownership are not on the resume.
 - The SQL/dbt bullet comes from the stated project list, not base.md.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1KIa0dOjWyeEOjcNrZWJTsk2xCKboPP4s
+- Resume (Google Doc): https://docs.google.com/document/d/1GSviW0j046GiHW4dIB1TFTuDV25fssgEDT0G-1S6lmA/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/1y5jFxMcjtOvMBs7ki39Q5qi1crGJfzQgtN4nniB1uBo/edit
