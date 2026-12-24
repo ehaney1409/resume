@@ -37,3 +37,9 @@ DoorLoop is property management software (B2B SaaS).
 - Holdout and incrementality test design: the cover letter ties this only to Eric's econometrics background, not to a past program.
 - 6sense is not on the resume tools line; Eric's 6sense sample letter says it was in his stack, so confirm before mentioning it.
 - Pay is not listed. The SQL/dbt bullet comes from the stated project list.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1NUxhE4698o3vs3K9ToBPMNoHEICb6JOx
+- Resume (Google Doc): https://docs.google.com/document/d/1HjASIUVmu3R4n8ac9uawMPFNi6tX3rtpGMidwaGVSe8/edit
+- Cover letter (Google Doc): https://docs.google.com/document/d/16EBeprtsPSES5j9HBo5Av66rFLeEwMja52pI1uVnAxk/edit
