@@ -70,7 +70,8 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 
 ## Additional Information
 
-- **Technical Skills:** SQL, Hightouch (SQL to Salesforce Integrator), Monte Carlo, Python, Google Sheets, MS Excel, Looker, and Tableau
-- **Certifications:** Tableau Desktop I: Fundamentals and Tableau Desktop II: Intermediate (Trailhead Academy)
-- **Sales/Marketing Tools:** Salesforce, HubSpot, ZoomInfo, Clay, Outreach, Gong, Apollo, ChiliPiper, and InsideView (Demandbase)
+- **Technical Skills:** SQL, Python, Hightouch, Monte Carlo, Tableau, Looker, Google Sheets, and MS Excel
+- **AI Tools:** Claude (agents and scheduled workflows), ChatGPT, Muse, Sellerate AI, Clay, and Cargo
+- **Certifications:** Tableau Desktop I and II (Trailhead Academy)
+- **Sales/Marketing Tools:** Salesforce, HubSpot, ZoomInfo, Outreach, Gong, Apollo, ChiliPiper, and InsideView
 - **Volunteering:** Arthritis Foundation Local Leadership Board (raised over $2,000 for research); animal rescue volunteer at Barks for Hope, Puerto Rico
