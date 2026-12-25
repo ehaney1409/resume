@@ -182,8 +182,9 @@ To revise an existing application, edit the Google Doc in place with the Google 
   Since 2026-12-25 Crescendo shows two titles: Manager, Marketing Strategy & Analytics (12/2026 - Present, 2 bullets) above
   Sr. Analyst, GTM Strategy & Ops (06/2026 - 12/2026). Application branches made before that have 7 lists and only build with the old master.
 - The two Manager bullets use facts Eric stated on 2026-12-25: demand gen and ICP refinement across 18,000 target accounts, and an ABM strategy
-  (in progress) prioritizing 4 key industries identified from internal data and 8 competitors. Keep "Building" present tense until Eric says it
-  launched. Don't add Manager-role duties or metrics beyond what Eric states, and never copy duties from a job posting.
+  (in progress) prioritizing 4 key industries identified from internal data and 8 competitors. A third bullet (stated 2026-12-25): building a version-controlled GTM
+  "Brain" in GitHub that updates daily through agentic monitoring of data, part of Crescendo's push to become AI-first across all departments. Keep "Building" present tense until Eric says these launched,
+  and don't add data sources, tools or results for the GTM Brain beyond what Eric states. Don't add Manager-role duties or metrics beyond what Eric states, and never copy duties from a job posting.
 - Real projects that may be used when relevant (Eric stated these):
   - Crescendo: SQL/dbt models behind the pipeline metrics dashboard, classifying opps by source (Marketing, BDR, AE).
   - Crescendo: a Python Streamlit "GTM Fantasy Draft" app used to run the AE account snake draft.

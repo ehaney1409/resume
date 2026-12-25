@@ -13,6 +13,7 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 
 - Lead demand generation and ICP refinement across 18,000 target accounts, aligning Marketing and Sales around priority segments
 - Building a targeted ABM strategy prioritizing 4 key industries, identified through analysis of internal data and 8 competitors
+- Building a version-controlled GTM "Brain" in GitHub, updated daily through agentic data monitoring, as part of Crescendo's push to become AI-first across all departments
 
 **Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – 12/2026</span>
 
@@ -34,7 +35,7 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 **Senior Sales Operations Analyst** <span class="right">01/2024 – 06/2025</span>
 
 - Owned Salesforce routing, Fullcast territory design, quota modeling, and performance governance for nearly 100 BDR and SDR reps
-- Rearchitected Salesforce distribution and routing infrastructure, reducing total routers by 60% through dynamic tagging and cutting 10 to 20 hours of admin time monthly
+- Rearchitected Salesforce routing, reducing total routers by 60% through dynamic tagging and cutting 10 to 20 hours of admin time monthly
 - Designed Fullcast territory and book management automation for the BDR team
 - Built Tableau-based quota promotion eligibility and activity governance dashboards
 - Modeled monthly quotas for a 65 to 70 rep organization
@@ -54,7 +55,6 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 ### Whitebox Inc. <span class="right">Baltimore, MD</span>
 **Sales Development Representative** <span class="right">10/2020 – 04/2021</span>
 
-- Engaged 2 to 3 inbound leads a day to identify qualified opportunities
 - Generated 10 to 15 qualified meetings monthly through inbound and outbound prospecting
 - Maintained CRM data hygiene and outbound account profiling using HubSpot and ZoomInfo
 
@@ -72,5 +72,5 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 
 - **Technical Skills:** SQL, Hightouch (SQL to Salesforce Integrator), Monte Carlo, Python, Google Sheets, MS Excel, Looker, and Tableau
 - **Certifications:** Tableau Desktop I: Fundamentals and Tableau Desktop II: Intermediate (Trailhead Academy)
-- **Sales/Marketing Tools:** ZoomInfo, RingLead, Apollo, InsideView (Demandbase), Gong, Outreach, ChiliPiper, Instantly, RevenueHero, Clay, HubSpot, and Salesforce
+- **Sales/Marketing Tools:** Salesforce, HubSpot, ZoomInfo, Clay, Outreach, Gong, Apollo, ChiliPiper, and InsideView (Demandbase)
 - **Volunteering:** Arthritis Foundation Local Leadership Board (raised over $2,000 for research); animal rescue volunteer at Barks for Hope, Puerto Rico
