@@ -52,12 +52,6 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 - Built a pipeline of 208 qualified opportunities worth $980,000 that resulted in $503,000 in revenue
 - Averaged 100 outbound calls daily and booked an average of 20 qualified opportunities monthly
 
-### Whitebox Inc. <span class="right">Baltimore, MD</span>
-**Sales Development Representative** <span class="right">10/2020 – 04/2021</span>
-
-- Generated 10 to 15 qualified meetings monthly through inbound and outbound prospecting
-- Maintained CRM data hygiene and outbound account profiling using HubSpot and ZoomInfo
-
 ## Education
 
 ### University of Maryland, Global Campus <span class="right">Adelphi, MD</span>
@@ -70,7 +64,7 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 
 ## Additional Information
 
-- **Technical Skills:** SQL, Python, Hightouch, Monte Carlo, Tableau, Looker, Google Sheets, and MS Excel
+- **Technical Skills:** SQL, Python, Hightouch (SQL to Salesforce), Monte Carlo, Tableau, Looker, Google Sheets, and MS Excel
 - **AI Tools:** Claude (agents and scheduled workflows), ChatGPT, Muse, Sellerate AI, Clay, and Cargo
 - **Certifications:** Tableau Desktop I and II (Trailhead Academy)
 - **Sales/Marketing Tools:** Salesforce, HubSpot, ZoomInfo, Outreach, Gong, Apollo, ChiliPiper, and InsideView

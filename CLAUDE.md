@@ -177,10 +177,10 @@ To revise an existing application, edit the Google Doc in place with the Google 
   or a long older bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
 - After upload, check that page 1 of the exported resume does not end on the "Sales Operations Analyst" title line. If it does, set `keepWithNext`
   on that paragraph in the Google Doc with `update_doc` (2026-12-18). `make_docx.py` sets this since 2026-12-19, so this is now a check, not a routine fix.
-- Keep exactly 8 bullet lists (5 roles + Crescendo's second title + Sprout's second title + Additional Information), or
+- Keep exactly 7 bullet lists (4 roles + Crescendo's second title + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
   Since 2026-12-25 Crescendo shows two titles: Manager, Marketing Strategy & Analytics (12/2026 - Present, 2 bullets) above
-  Sr. Analyst, GTM Strategy & Ops (06/2026 - 12/2026). Application branches made before that have 7 lists and only build with the old master.
+  Sr. Analyst, GTM Strategy & Ops (06/2026 - 12/2026). Whitebox was dropped the same day (Eric's call). Application branches made before 2026-12-25 only build with the old master.
 - The two Manager bullets use facts Eric stated on 2026-12-25: demand gen and ICP refinement across 18,000 target accounts, and an ABM strategy
   (in progress) prioritizing 4 key industries identified from internal data and 8 competitors. A third bullet (stated 2026-12-25): building a version-controlled GTM
   "Brain" in GitHub that updates daily through agentic monitoring of data, part of Crescendo's push to become AI-first across all departments. Keep "Building" present tense until Eric says these launched,

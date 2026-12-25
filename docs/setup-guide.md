@@ -254,7 +254,7 @@ Claude adds an entry here whenever the workflow changes.
 
 - **2026-12-25: Your Manager promotion is on the resume.** Crescendo now shows both titles, Manager, Marketing Strategy & Analytics on top
   and Sr. Analyst, GTM Strategy & Ops below, the same way Sprout shows your two titles. The resume template and builder were updated to match.
-  Barks for Hope was added to Volunteering. To make room, a few older bullets were shortened and the Sprout QBR bullet was dropped.
+  Barks for Hope was added to Volunteering, plus a new AI Tools line and a GTM Brain bullet. Whitebox was dropped to make room. To make room, a few older bullets were shortened and the Sprout QBR bullet was dropped.
 - **2026-12-23: New posting reader.** Claude can now read JobScore career boards (used by Finalsite) directly, with posting dates.
 - **2026-12-20: Company board sweep and Himalayas.** The daily search now checks about 940 company job boards directly and uses Himalayas as another dated source.
   5 applications drafted (ServiceTitan x2, Ping Identity, Fieldwire, Skillsoft).
