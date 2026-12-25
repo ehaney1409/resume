@@ -11,8 +11,8 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 ### CrescendoAI Inc. <span class="right">San Francisco, CA (Remote)</span>
 **Manager, Marketing Strategy & Analytics** <span class="right">12/2026 – Present</span>
 
-- Lead demand generation, ICP refinement, and ABM strategy to focus Marketing and Sales on high-value accounts
-- Turn GTM analytics into pipeline by aligning Marketing and Sales around priority segments
+- Lead demand generation and ICP refinement across 18,000 target accounts, aligning Marketing and Sales around priority segments
+- Building a targeted ABM strategy prioritizing 4 key industries, identified through analysis of internal data and 8 competitors
 
 **Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – 12/2026</span>
 

@@ -181,8 +181,9 @@ To revise an existing application, edit the Google Doc in place with the Google 
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
   Since 2026-12-25 Crescendo shows two titles: Manager, Marketing Strategy & Analytics (12/2026 - Present, 2 bullets) above
   Sr. Analyst, GTM Strategy & Ops (06/2026 - 12/2026). Application branches made before that have 7 lists and only build with the old master.
-- The two Manager bullets are Eric's own LinkedIn Summary wording (demand gen strategy, ICP refinement, ABM; aligning Marketing and Sales on
-  priority segments). Don't add Manager-role duties or metrics beyond what Eric states, and never copy duties from a job posting.
+- The two Manager bullets use facts Eric stated on 2026-12-25: demand gen and ICP refinement across 18,000 target accounts, and an ABM strategy
+  (in progress) prioritizing 4 key industries identified from internal data and 8 competitors. Keep "Building" present tense until Eric says it
+  launched. Don't add Manager-role duties or metrics beyond what Eric states, and never copy duties from a job posting.
 - Real projects that may be used when relevant (Eric stated these):
   - Crescendo: SQL/dbt models behind the pipeline metrics dashboard, classifying opps by source (Marketing, BDR, AE).
   - Crescendo: a Python Streamlit "GTM Fantasy Draft" app used to run the AE account snake draft.
