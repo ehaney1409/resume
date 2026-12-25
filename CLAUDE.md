@@ -174,11 +174,15 @@ To revise an existing application, edit the Google Doc in place with the Google 
 - **Never invent experience, tools, titles, dates or metrics.** Reorder bullets, sharpen wording toward
   the posting's language, rewrite the summary, and reorder skills. Keep every number exactly as in base.md.
 - Base resume fills 2 pages almost exactly. If you add a bullet (e.g. a stated project), trim elsewhere (shorter summary,
-  or the long AE Promotion bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
+  or a long older bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
 - After upload, check that page 1 of the exported resume does not end on the "Sales Operations Analyst" title line. If it does, set `keepWithNext`
   on that paragraph in the Google Doc with `update_doc` (2026-12-18). `make_docx.py` sets this since 2026-12-19, so this is now a check, not a routine fix.
-- Keep exactly 7 bullet lists (5 roles + Sprout's second title + Additional Information), or
+- Keep exactly 8 bullet lists (5 roles + Crescendo's second title + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
+  Since 2026-12-25 Crescendo shows two titles: Manager, Marketing Strategy & Analytics (12/2026 - Present, 2 bullets) above
+  Sr. Analyst, GTM Strategy & Ops (06/2026 - 12/2026). Application branches made before that have 7 lists and only build with the old master.
+- The two Manager bullets are Eric's own LinkedIn Summary wording (demand gen strategy, ICP refinement, ABM; aligning Marketing and Sales on
+  priority segments). Don't add Manager-role duties or metrics beyond what Eric states, and never copy duties from a job posting.
 - Real projects that may be used when relevant (Eric stated these):
   - Crescendo: SQL/dbt models behind the pipeline metrics dashboard, classifying opps by source (Marketing, BDR, AE).
   - Crescendo: a Python Streamlit "GTM Fantasy Draft" app used to run the AE account snake draft.

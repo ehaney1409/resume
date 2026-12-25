@@ -149,9 +149,9 @@ def build_resume(md, out):
     for block, items in zip(blocks, lists):
         replace_block(block, items)
 
-    # don't strand Sprout's second title line at the bottom of page 1
+    # don't strand a second title line (Crescendo, Sprout) at the bottom of a page
     for p in d.paragraphs:
-        if p.text.startswith("Sales Operations Analyst"):
+        if p.text.startswith(("Sales Operations Analyst", "Sr. Analyst, GTM Strategy")):
             p.paragraph_format.keep_with_next = True
 
     d.save(out)

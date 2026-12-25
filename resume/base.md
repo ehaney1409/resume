@@ -4,12 +4,17 @@
 
 ## Executive Summary
 
-Revenue Operations and GTM Strategy leader with a foundation in econometrics and data analytics. Designs ICP scoring, segmentation, territory, and marketing allocation systems to improve revenue efficiency. Previously architected a GTM targeting engine at Monte Carlo Data that redefined ICP, territory focus, and marketing spend allocation. At Crescendo AI, built the GTM Reset Operating Model supporting a $30M ARR, 18-month target and the Salesforce quota system that now serves as the source of truth for pipeline.
+Revenue Operations and GTM Strategy leader with a foundation in econometrics and data analytics. Designs ICP scoring, segmentation, territory, and marketing allocation systems to improve revenue efficiency. Now Manager, Marketing Strategy & Analytics at Crescendo AI, leading demand generation, ICP refinement, and ABM, after building its GTM Operating Model and Salesforce quota system. Previously architected the GTM targeting engine at Monte Carlo Data.
 
 ## Experience
 
 ### CrescendoAI Inc. <span class="right">San Francisco, CA (Remote)</span>
-**Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – Present</span>
+**Manager, Marketing Strategy & Analytics** <span class="right">12/2026 – Present</span>
+
+- Lead demand generation, ICP refinement, and ABM strategy to focus Marketing and Sales on high-value accounts
+- Turn GTM analytics into pipeline by aligning Marketing and Sales around priority segments
+
+**Sr. Analyst, GTM Strategy & Ops** <span class="right">06/2026 – 12/2026</span>
 
 - Built the GTM Operating Model for a $30M ARR, 18-month target, with a rep-level capacity and productivity baseline
 - Scaled the Sellerate AI BDR program from 4 to 8 reps, generating 167 responses, 26 completed meetings, and 19 SQOs at a 73% conversion rate
@@ -28,7 +33,7 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 ### Sprout Social, Inc. <span class="right">Chicago, IL (Remote)</span>
 **Senior Sales Operations Analyst** <span class="right">01/2024 – 06/2025</span>
 
-- Owned revenue infrastructure for Salesforce routing, Fullcast territory design, quota modeling, and performance governance for nearly 100 reps in BDR and SDR teams
+- Owned Salesforce routing, Fullcast territory design, quota modeling, and performance governance for nearly 100 BDR and SDR reps
 - Rearchitected Salesforce distribution and routing infrastructure, reducing total routers by 60% through dynamic tagging and cutting 10 to 20 hours of admin time monthly
 - Designed Fullcast territory and book management automation for the BDR team
 - Built Tableau-based quota promotion eligibility and activity governance dashboards
@@ -37,20 +42,19 @@ Revenue Operations and GTM Strategy leader with a foundation in econometrics and
 **Sales Operations Analyst** <span class="right">07/2022 – 01/2024</span>
 
 - Built Tableau scorecard dashboards used by GTM leadership to manage BDR performance, contributing to 65% year-over-year growth
-- Created an AE Promotion dashboard in Tableau, integrating multiple data sources to enhance visibility into AE promotion eligibility within the BDR organization, which streamlined the promotion process
-- Supported quarterly QBR performance analysis for SDR and BDR organizations
+- Created an AE Promotion dashboard in Tableau, integrating multiple data sources to track AE promotion eligibility
 
 ### ZoomInfo Technologies Inc. <span class="right">Bethesda, MD (Remote)</span>
 **Sales Development Representative** <span class="right">04/2021 – 03/2022</span>
 
-- Educated Director, VP, and C-level executives on the full suite of applications, aligning ZoomInfo's value with challenges across their sales, marketing, and recruiting teams
+- Educated Director, VP, and C-level executives on ZoomInfo's full suite across sales, marketing, and recruiting
 - Built a pipeline of 208 qualified opportunities worth $980,000 that resulted in $503,000 in revenue
 - Averaged 100 outbound calls daily and booked an average of 20 qualified opportunities monthly
 
 ### Whitebox Inc. <span class="right">Baltimore, MD</span>
 **Sales Development Representative** <span class="right">10/2020 – 04/2021</span>
 
-- Processed, responded to, and engaged with 2 to 3 inbound leads a day to identify qualified leads and opportunities
+- Engaged 2 to 3 inbound leads a day to identify qualified opportunities
 - Generated 10 to 15 qualified meetings monthly through inbound and outbound prospecting
 - Maintained CRM data hygiene and outbound account profiling using HubSpot and ZoomInfo
 
@@ -69,4 +73,4 @@ Relevant Coursework: Statistics I and II, Econometrics I and II
 - **Technical Skills:** SQL, Hightouch (SQL to Salesforce Integrator), Monte Carlo, Python, Google Sheets, MS Excel, Looker, and Tableau
 - **Certifications:** Tableau Desktop I: Fundamentals and Tableau Desktop II: Intermediate (Trailhead Academy)
 - **Sales/Marketing Tools:** ZoomInfo, RingLead, Apollo, InsideView (Demandbase), Gong, Outreach, ChiliPiper, Instantly, RevenueHero, Clay, HubSpot, and Salesforce
-- **Volunteering:** Local Leadership Board for Arthritis Foundation; raised over $2,000 supporting research for both the Arthritis Foundation and Arthritis National Research Foundation
+- **Volunteering:** Arthritis Foundation Local Leadership Board (raised over $2,000 for research); animal rescue volunteer at Barks for Hope, Puerto Rico
