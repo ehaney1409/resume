@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-25 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-26 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -252,6 +252,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-26: Date check for Himalayas.** Himalayas sometimes shows an old posting as new, so Claude now confirms the date on the company's own posting.
+  It can also read Jobvite boards (used by Anthology / Blackboard). No drafts that day (holiday lull).
 - **2026-12-25: Your Manager promotion is on the resume.** Crescendo now shows both titles, Manager, Marketing Strategy & Analytics on top
   and Sr. Analyst, GTM Strategy & Ops below, the same way Sprout shows your two titles. The resume template and builder were updated to match.
   Barks for Hope was added to Volunteering, plus a new AI Tools line and a GTM Brain bullet. Whitebox was dropped to make room. To make room, a few older bullets were shortened and the Sprout QBR bullet was dropped.

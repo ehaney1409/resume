@@ -131,6 +131,8 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   `/jobs/revenue-operations-analyst`, `/jobs/marketing-operations`. Also include "insights", "strategy" and "ICP" in title filters.
 - Paylocity (learned 2026-12-19): the company's `recruiting.paylocity.com/recruiting/jobs/All/<guid>/<name>` page has `window.pageData` JSON with `JobId` and `PublishedDate`;
   the posting is `/Recruiting/Jobs/Details/<JobId>`. JazzHR (`<co>.applytojob.com`) pages carry a JSON-LD `datePosted`. Phenom sites (careers.cisco.com) have JSON-LD on `/global/en/job/<id>`.
+- Jobvite boards (`jobs.jobvite.com/<co>/job/<id>`, e.g. Anthology / Blackboard): curl the page for a JSON-LD JobPosting with `datePosted` and `baseSalary`. Himalayas `pubDate`
+  can be two months later than the ATS date (Anthology: Oct 22 vs Dec 24), so confirm the date on the original posting (learned 2026-12-26).
 - JobScore boards (`careers.jobscore.com/careers/<co>`, e.g. Finalsite): curl `https://careers.jobscore.com/jobs/<co>/feed.json` for every posting with full
   description, location, remote flag and `opened_date` (learned 2026-12-23).
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
