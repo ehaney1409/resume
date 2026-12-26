@@ -125,6 +125,10 @@ To set it up, tell Claude:
 > following the CLAUDE.md runbook in my resume repo. Criteria: [functions], [seniority range], [US remote only, or your
 > locations], posted in the last 5 days. Skip jobs already in my tracker. Cap it at 10 drafts per day.
 
+**Current focus (since 2026-12-26):** marketing strategy and operations roles like your Sierra interview (lead scoring and routing, funnel
+reporting, deciding where marketing should invest), ABM and demand gen strategy, GTM strategy and analytics, and AI or GTM engineering roles
+that build agent-driven workflows. Pure sales ops roles (CRM admin, deal desk, sales ops support) are no longer drafted.
+
 Choices worth making up front:
 
 | Choice | Options | Suggestion |
@@ -252,6 +256,8 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-26: Search pivot.** At your request the search now leans toward marketing strategy and operations (Sierra-style roles) and AI / GTM
+  engineering roles, and skips pure sales ops. The board sweep no longer drops GTM Engineer-type titles.
 - **2026-12-26: Date check for Himalayas.** Himalayas sometimes shows an old posting as new, so Claude now confirms the date on the company's own posting.
   It can also read Jobvite boards (used by Anthology / Blackboard). No drafts that day (holiday lull).
 - **2026-12-25: Your Manager promotion is on the resume.** Crescendo now shows both titles, Manager, Marketing Strategy & Analytics on top

@@ -25,6 +25,17 @@ Row 1 is the header. Newest rows go at the top (row 2).
     pipeline targets, channel/budget allocation, funnel analytics, or SDR/BDR alignment (Eric's Monte Carlo and Crescendo work).
     Score lower (fit 2-3) and flag "Verify" when the role is mainly hands-on paid media buying, MAP campaign building, or
     multi-touch attribution. Skip as `off-function` when the core is content, creative, brand, events, or field marketing.
+- **Focus (pivot 2026-12-26, Eric's call):** lean toward roles that match his current Manager, Marketing Strategy & Analytics job and his AI-first work.
+  - Score highest (fit 4-5): Marketing Strategy & Operations / Marketing Strategy & Analytics, marketing-to-sales funnel ops (lead scoring and routing,
+    funnel stages and SLAs, funnel and pipeline reporting by segment, where marketing should invest), ABM / demand gen *strategy*, ICP and segmentation,
+    GTM Strategy & Ops, RevOps with a marketing or strategy tilt, and GTM / marketing analytics. Benchmark: Sierra's "Marketing Strategy & Operations"
+    (Ashby 375aac8b, Eric is interviewing for it): own lead flow from Marketing to Sales, automate program ops with AI tooling, standardize funnel data,
+    own funnel reporting, recommend investment from pipeline analysis.
+  - Also in scope, scored up when the work is agentic or AI-first: GTM Engineer, AI GTM Operations, GTM / RevOps / marketing systems builder roles
+    (Clay, LLM workflows, automation, Salesforce data flows). Score 2-3 and flag "Verify" when the core is front-end web development (HTML/CSS/JS,
+    Webflow builds) or production software engineering. `board_sweep.py` keeps GTM / RevOps / marketing / AI "engineer" titles since 2026-12-26.
+  - Narrowed out: pure Sales Operations roles. Skip as `off-function` when the core is sales ops support, CRM / Salesforce admin, deal desk, order
+    management, or comp administration. A sales ops-titled role that is mainly GTM planning (territory, capacity, segmentation) can still count, at fit 2-3.
 - Seniority: Senior Analyst, Lead Analyst, Manager, Senior Manager. Skip Director/Head/VP, and skip junior or associate roles.
 - Location: **US remote only.** Skip hybrid or onsite roles, and any listing restricted to non-US locations.
 - Fresh: posted in roughly the last 5 days, still open (widened from 3 days on 2026-12-13 at Eric's request).
@@ -129,6 +140,7 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   returns many category URLs that WebFetch can then open. Always check the `retrieved_at` date; some copies are weeks old. Worth opening each run: `/us/jobs/saas/` (found Rithum,
   whose title has no ops keyword), `/us/jobs/demand-generation-manager/`, `/us/jobs/operations-analyst/`, and the no-www `remoterocketship.com/jobs/sales-operations-manager`,
   `/jobs/revenue-operations-analyst`, `/jobs/marketing-operations`. Also include "insights", "strategy" and "ICP" in title filters.
+  Since 2026-12-26 also search "marketing strategy", "GTM engineer", "AI operations" and "marketing engineer" (Himalayas terms, web search).
 - Paylocity (learned 2026-12-19): the company's `recruiting.paylocity.com/recruiting/jobs/All/<guid>/<name>` page has `window.pageData` JSON with `JobId` and `PublishedDate`;
   the posting is `/Recruiting/Jobs/Details/<JobId>`. JazzHR (`<co>.applytojob.com`) pages carry a JSON-LD `datePosted`. Phenom sites (careers.cisco.com) have JSON-LD on `/global/en/job/<id>`.
 - Jobvite boards (`jobs.jobvite.com/<co>/job/<id>`, e.g. Anthology / Blackboard): curl the page for a JSON-LD JobPosting with `datePosted` and `baseSalary`. Himalayas `pubDate`
@@ -244,6 +256,9 @@ Eric uses these logs to quality-check and tune the search. Follow `search-logs/R
 
 - 2026-12-13 (Eric): look for roles posted in the last 5 days instead of 3; 3 days was too restrictive.
 - 2026-12-13 (Eric): include ABM marketing and Demand Generation roles in the search.
+
+- 2026-12-26 (Eric): pivot toward Marketing Strategy & Ops / Analytics (benchmark: Sierra Marketing Strategy & Operations) and AI / GTM engineering roles;
+  narrow out pure Sales Ops (CRM admin, deal desk, sales ops support). Details under Search criteria > Focus.
 
 - 2026-12-07 (Eric, relayed by Muse in Agent notes): aim for 5-10 new jobs added per day. Search more sources to reach this;
   don't loosen the fit criteria to hit the number. If a run finds fewer, say so in the summary and log.

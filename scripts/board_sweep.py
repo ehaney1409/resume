@@ -12,7 +12,10 @@ URL = {"gh": "https://boards-api.greenhouse.io/v1/boards/{}/jobs",
        "lv": "https://api.lever.co/v0/postings/{}?mode=json"}
 KEEP = re.compile(r"rev(enue)? ?op|revops|sales (op|strat|plan|analy)|marketing|growth|gtm|go[- ]to[- ]market|demand|"
                   r"\babm\b|account[- ]based|revenue|commercial|business (op|analy|system)|strateg|insights|field op|territor|"
-                  r"compensation|crm|salesforce|\bicp\b|segmentation|pipeline|renewal|operations (analyst|manager|lead)|orchestrat", re.I)
+                  r"compensation|crm|salesforce|\bicp\b|segmentation|pipeline|renewal|operations (analyst|manager|lead)|orchestrat|"
+                  r"\bai\b.{0,20}(gtm|ops|operations|automation|enablement)|agentic|automation", re.I)
+# GTM / RevOps engineering titles are in scope (2026-12-26), so "engineer" in these phrases is not a reason to drop.
+GTM_ENG = re.compile(r"(gtm|go[- ]to[- ]market|revops|rev(enue)? ?op\w*|revenue|growth|marketing|sales|business systems|\bai\b)( ops| operations| systems| automation)? engineer(ing)?", re.I)
 DROP = re.compile(r"\b(director|vp|vice president|head|chief|intern|internship|coordinator|junior|jr|developer|architect|"
                   r"engineer|engineering|executive|representative|counsel|accountant|recruiter|designer|writer|scientist|"
                   r"nurse|product manager|content|creative|social|events?|field marketing|product marketing|brand|legal)\b", re.I)
@@ -48,7 +51,7 @@ def main():
         jobs = [j for r in ex.map(fetch, lines) for j in r]
     hits = set()
     for slug, title, loc, date, url in jobs:
-        if date < since or not KEEP.search(title) or DROP.search(title):
+        if date < since or not KEEP.search(title) or DROP.search(GTM_ENG.sub(' ', title)):
             continue
         if not (re.search(r"remote|distributed|anywhere", loc, re.I) or US.search(loc)) or (NOT_US.search(loc) and not US.search(loc)):
             continue
