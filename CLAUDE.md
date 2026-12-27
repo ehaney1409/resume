@@ -191,6 +191,9 @@ To revise an existing application, edit the Google Doc in place with the Google 
   or a long older bullet) and check the page count with `soffice --headless --convert-to pdf` before uploading (2026-12-08).
 - After upload, check that page 1 of the exported resume does not end on the "Sales Operations Analyst" title line. If it does, set `keepWithNext`
   on that paragraph in the Google Doc with `update_doc` (2026-12-18). `make_docx.py` sets this since 2026-12-19, so this is now a check, not a routine fix.
+- Experience bullets must all share one format: 24 pt right indent, single spacing, 1 pt above, 0 below (Eric, 2026-12-26). The original Google Doc had
+  a 56 pt right indent on Sprout's bullets and uneven spacing elsewhere. The master .docx was fixed and `make_docx.py` enforces it, and also keeps each
+  role heading with its first bullet. When checking an export, also make sure no role heading sits at the bottom of page 1 with only one bullet under it.
 - Keep exactly 7 bullet lists (4 roles + Crescendo's second title + Sprout's second title + Additional Information), or
   `make_docx.py` will refuse to build. Company names, titles, dates and education come from the master .docx.
   Since 2026-12-25 Crescendo shows two titles: Manager, Marketing Strategy & Analytics (12/2026 - Present, 3 bullets) above

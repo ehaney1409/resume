@@ -120,6 +120,43 @@ def strip_fonts(path):
     shutil.move(tmp, path)
 
 
+def normalize_experience_bullets(d, keep=True):
+    """Give every Experience bullet the same format (learned 2026-12-26).
+
+    The master came from Eric's original Google Doc, where each role's bullets had
+    different right indents (Sprout's was 56 pt) and line spacing. Use the
+    Crescendo / Monte Carlo format everywhere: 24 pt right indent, single spacing,
+    1 pt above, 0 below. Also keep each role heading with its first bullet so a
+    heading never sits alone at the bottom of a page.
+    """
+    from docx.shared import Pt
+    blocks, cur, prev, heads = [], [], None, []
+    for p in d.paragraphs:
+        if p.text.strip().upper().startswith("EDUCATION"):
+            break
+        if is_bullet(p):
+            if not cur and prev is not None:
+                heads.append(prev)
+            cur.append(p)
+        else:
+            if cur:
+                blocks.append(cur); cur = []
+            prev = p
+    if cur:
+        blocks.append(cur)
+    for block in blocks:
+        for p in block:
+            f = p.paragraph_format
+            f.right_indent = Pt(24)
+            f.line_spacing = 1.0
+            f.space_before = Pt(1)
+            f.space_after = Pt(0)
+            f.keep_with_next = None
+    if keep:
+        for h in heads:
+            h.paragraph_format.keep_with_next = True
+
+
 # ---------- builders ----------
 def build_resume(md, out):
     summary, lists = parse_resume_md(md)
@@ -153,6 +190,8 @@ def build_resume(md, out):
     for p in d.paragraphs:
         if p.text.startswith(("Sales Operations Analyst", "Sr. Analyst, GTM Strategy")):
             p.paragraph_format.keep_with_next = True
+
+    normalize_experience_bullets(d)
 
     d.save(out)
     strip_fonts(out)

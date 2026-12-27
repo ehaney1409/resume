@@ -256,6 +256,9 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-26: Resume bullet formatting fixed.** You spotted that Sprout Social's bullets were narrower than the other jobs (a right indent at about 5 3/4").
+  The cause was uneven formatting in the original resume Google Doc, which the template copies. The template and build script now give every job's bullets
+  the same width and spacing, and every resume already in Drive was corrected to match. Your original Google Doc was not changed.
 - **2026-12-26: Search pivot.** At your request the search now leans toward marketing strategy and operations (Sierra-style roles) and AI / GTM
   engineering roles, and skips pure sales ops. The board sweep no longer drops GTM Engineer-type titles.
 - **2026-12-26: Date check for Himalayas.** Himalayas sometimes shows an old posting as new, so Claude now confirms the date on the company's own posting.
