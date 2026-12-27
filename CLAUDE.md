@@ -112,6 +112,10 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
 - SAP SuccessFactors boards (e.g. `jobs.dfinsolutions.com`): curl `/search/?q=<keyword>` for job links; each job page has the
   full description and a posted date (learned 2026-12-09). Oracle HCM boards (e.g. Sinch, `*.fa.ocs.oraclecloud.com`): the REST
   search did not return US jobs on 2026-12-09, so treat those postings as unreadable if not found.
+  It did work for Icertis on 2026-12-27: curl `https://<host>/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList`
+  `&finder=findReqs;siteNumber=CX_1,keyword=<kw>,limit=25,sortBy=POSTING_DATES_DESC` returns `PostedDate` and `WorkplaceType`. Workday boards: POST JSON
+  `{"appliedFacets":{},"limit":20,"offset":0,"searchText":"<kw>"}` to `https://<co>.wdN.myworkdayjobs.com/wday/cxs/<co>/<site>/jobs`, then GET
+  `.../<site>/job/<path>` for the description and `startDate` (Clear Channel Outdoor, 2026-12-27).
 - SmartRecruiters (`jobs.smartrecruiters.com/<co>/<id>-...`): curl `https://api.smartrecruiters.com/v1/companies/<co>/postings/<id>`
   for `releasedDate`, `location.remote`, and `jobAd.sections` (learned 2026-12-10). Kula boards (`careers.kula.ai/<co>/<id>-...`,
   e.g. Invoca) carry a JSON-LD JobPosting with `datePosted`, `baseSalary` and location limits.
