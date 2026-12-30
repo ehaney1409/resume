@@ -1,6 +1,6 @@
 # AI-Assisted Job Search: Setup Guide
 
-*Living document. Last updated 2026-12-27 by Claude. See the [Changelog](#changelog) at the bottom.*
+*Living document. Last updated 2026-12-30 by Claude. See the [Changelog](#changelog) at the bottom.*
 
 ## What this is
 
@@ -256,6 +256,7 @@ Tips:
 
 Claude adds an entry here whenever the workflow changes.
 
+- **2026-12-30: Two more ways to read job posts.** Claude can now read Workable job boards as plain text (used by GroundTruth) and checks a company's own careers page before using a Himalayas apply link, since Himalayas-only links can need a login. SEON and Jama Software were added to the daily company sweep.
 - **2026-12-27: Two more company job sites can be read directly.** Claude can now search Oracle-hosted career sites (used by Icertis) and Workday career sites (used by Clear Channel Outdoor) to get exact posting dates, so fewer listings end up marked unreadable. OfficeSpace Software's job board was added to the daily company sweep.
 - **2026-12-26: Resume bullet formatting fixed.** You spotted that Sprout Social's bullets were narrower than the other jobs (a right indent at about 5 3/4").
   The cause was uneven formatting in the original resume Google Doc, which the template copies. The template and build script now give every job's bullets

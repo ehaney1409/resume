@@ -151,6 +151,9 @@ Vary titles across RevOps / SalesOps / MarketingOps / GTM Strategy & Ops / GTM A
   can be two months later than the ATS date (Anthology: Oct 22 vs Dec 24), so confirm the date on the original posting (learned 2026-12-26).
 - JobScore boards (`careers.jobscore.com/careers/<co>`, e.g. Finalsite): curl `https://careers.jobscore.com/jobs/<co>/feed.json` for every posting with full
   description, location, remote flag and `opened_date` (learned 2026-12-23).
+- Workable boards also serve Markdown (learned 2026-12-30): curl `https://apply.workable.com/<acct>/jobs.md` lists every opening with posted date, pay and
+  remote flag, and `/jobs/view/<code>.md` has the full text (GroundTruth; the JSON API returned 429). Breezy boards (`<co>.breezy.hr/json`) found Drips' original
+  posting behind a Himalayas "originally posted on Himalayas" listing; check the company careers page before using a Himalayas apply link (Improvado's needed a login).
 - Workday job pages often return 429 to curl; read the Remote Rocketship job page (`/us/publicjobs/company/...`) instead.
 - If WebFetch refuses an API URL (not seen in search results), call the same API with curl from the shell; it worked
   on 2026-12-06. Greenhouse's `first_published` and Ashby's `publishedAt` give the exact posting date. A 404 means closed.
