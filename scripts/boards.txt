@@ -954,3 +954,4 @@ gh officespacesoftware
 ash seon
 gh jamasoftware
 gh unframe
+gh eonio
